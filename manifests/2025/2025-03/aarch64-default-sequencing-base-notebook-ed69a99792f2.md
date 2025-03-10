@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-03-09T10:25:56Z
+- Build timestamp: 2025-03-10T03:29:34Z
 - Docker image: `quay.io/fbnrst/sequencing-base-notebook:ed69a99792f2`
 - Docker image size: 9.72GB
 - Git commit SHA: [ed69a99792f28878e4cf8ecc109d43e8dffee9c6](https://github.com/jupyter/docker-stacks/commit/ed69a99792f28878e4cf8ecc109d43e8dffee9c6)
@@ -87,10 +87,10 @@ List of packages in environment: "/opt/conda"
 ──────────────────────────────────────────────────────────────────────────────────────────
   _openmp_mutex                     4.5             2_gnu                    conda-forge
   _r-mutex                          1.0.1           anacondar_1              conda-forge
-  aiohappyeyeballs                  2.4.6           pyhd8ed1ab_0             conda-forge
+  aiohappyeyeballs                  2.5.0           pyhd8ed1ab_0             conda-forge
   aiohttp                           3.11.13         py312hcc812fe_0          conda-forge
   aiosignal                         1.3.2           pyhd8ed1ab_0             conda-forge
-  alembic                           1.14.1          pyhd8ed1ab_0             conda-forge
+  alembic                           1.15.1          pyhd8ed1ab_0             conda-forge
   altair                            5.5.0           pyhd8ed1ab_1             conda-forge
   annotated-types                   0.7.0           pyhd8ed1ab_1             conda-forge
   anyio                             4.8.0           pyhd8ed1ab_0             conda-forge
@@ -178,7 +178,7 @@ List of packages in environment: "/opt/conda"
   ca-certificates                   2025.1.31       hcefe29a_0               conda-forge
   cached-property                   1.5.2           hd8ed1ab_1               conda-forge
   cached_property                   1.5.2           pyha770c72_1             conda-forge
-  cairo                             1.18.2          h83712da_1               conda-forge
+  cairo                             1.18.4          h83712da_0               conda-forge
   certifi                           2025.1.31       pyhd8ed1ab_0             conda-forge
   certipy                           0.2.1           pyhd8ed1ab_1             conda-forge
   cffi                              1.17.1          py312hac81daf_0          conda-forge
@@ -203,7 +203,7 @@ List of packages in environment: "/opt/conda"
   dask                              2025.2.0        pyhd8ed1ab_0             conda-forge
   dask-core                         2025.2.0        pyhd8ed1ab_0             conda-forge
   dav1d                             1.2.1           h31becfc_0               conda-forge
-  debugpy                           1.8.12          py312h6f74592_0          conda-forge
+  debugpy                           1.8.13          py312h6f74592_0          conda-forge
   decorator                         5.2.1           pyhd8ed1ab_0             conda-forge
   defusedxml                        0.7.1           pyhd8ed1ab_0             conda-forge
   dill                              0.3.9           pyhd8ed1ab_1             conda-forge
@@ -226,7 +226,7 @@ List of packages in environment: "/opt/conda"
   fribidi                           1.0.10          hb9de7d4_0               conda-forge
   frozendict                        2.4.6           py312hb2c0f52_0          conda-forge
   frozenlist                        1.5.0           py312hcc812fe_1          conda-forge
-  fsspec                            2025.2.0        pyhd8ed1ab_0             conda-forge
+  fsspec                            2025.3.0        pyhd8ed1ab_0             conda-forge
   future                            1.0.0           pyhd8ed1ab_2             conda-forge
   gcc_impl_linux-aarch64            14.2.0          h39ab8d2_2               conda-forge
   gflags                            2.2.2           h5ad3122_1005            conda-forge
@@ -260,13 +260,13 @@ List of packages in environment: "/opt/conda"
   importlib_resources               6.5.2           pyhd8ed1ab_0             conda-forge
   ipykernel                         6.29.5          pyh3099207_0             conda-forge
   ipympl                            0.9.6           pyhd8ed1ab_0             conda-forge
-  ipython                           8.33.0          pyh907856f_0             conda-forge
+  ipython                           8.34.0          pyh907856f_0             conda-forge
   ipython_genutils                  0.2.0           pyhd8ed1ab_2             conda-forge
   ipython_pygments_lexers           1.1.1           pyhd8ed1ab_0             conda-forge
   ipywidgets                        8.1.5           pyhd8ed1ab_1             conda-forge
   isoduration                       20.11.0         pyhd8ed1ab_1             conda-forge
   jedi                              0.19.2          pyhd8ed1ab_1             conda-forge
-  jinja2                            3.1.5           pyhd8ed1ab_0             conda-forge
+  jinja2                            3.1.6           pyhd8ed1ab_0             conda-forge
   joblib                            1.4.2           pyhd8ed1ab_1             conda-forge
   jq                                1.7.1           h31becfc_0               conda-forge
   json5                             0.10.0          pyhd8ed1ab_1             conda-forge
@@ -392,7 +392,7 @@ List of packages in environment: "/opt/conda"
   msgpack-python                    1.1.0           py312h451a7dd_0          conda-forge
   multidict                         6.1.0           py312hcc812fe_2          conda-forge
   munkres                           1.1.4           pyh9f0ad1d_0             conda-forge
-  narwhals                          1.29.0          pyhd8ed1ab_0             conda-forge
+  narwhals                          1.29.1          pyhd8ed1ab_0             conda-forge
   nbclassic                         1.2.0           pyhd8ed1ab_0             conda-forge
   nbclient                          0.10.2          pyhd8ed1ab_0             conda-forge
   nbconvert-core                    7.16.6          pyh29332c3_0             conda-forge
@@ -479,7 +479,7 @@ List of packages in environment: "/opt/conda"
   r-base                            4.3.3           h6d8da81_16              conda-forge
   r-base64enc                       0.1_3           r43hc1cf72c_1007         conda-forge
   r-bh                              1.87.0_1        r43hc72bb7e_0            conda-forge
-  r-bit                             4.5.0.1         r43hdd76399_0            conda-forge
+  r-bit                             4.6.0           r43hdd76399_0            conda-forge
   r-bit64                           4.5.2           r43hdd76399_0            conda-forge
   r-bitops                          1.0_9           r43hdd76399_0            conda-forge
   r-blob                            1.2.4           r43hc72bb7e_2            conda-forge
@@ -515,7 +515,7 @@ List of packages in environment: "/opt/conda"
   r-crayon                          1.5.3           r43hc72bb7e_1            conda-forge
   r-credentials                     2.0.2           r43hc72bb7e_0            conda-forge
   r-crosstalk                       1.2.1           r43hc72bb7e_1            conda-forge
-  r-curl                            6.0.1           r43h8829f0d_0            conda-forge
+  r-curl                            6.2.1           r43h8829f0d_0            conda-forge
   r-cyclocomp                       1.1.1           r43hc72bb7e_1            conda-forge
   r-data.table                      1.17.0          r43he45995e_0            conda-forge
   r-dbi                             1.2.3           r43hc72bb7e_1            conda-forge
@@ -594,7 +594,7 @@ List of packages in environment: "/opt/conda"
   r-htmlwidgets                     1.6.4           r43h785f33e_3            conda-forge
   r-httpuv                          1.6.15          r43h6170684_1            conda-forge
   r-httr                            1.4.7           r43hc72bb7e_1            conda-forge
-  r-httr2                           1.1.0           r43hc72bb7e_0            conda-forge
+  r-httr2                           1.1.1           r43hc72bb7e_0            conda-forge
   r-ids                             1.0.1           r43hc72bb7e_4            conda-forge
   r-igraph                          2.0.3           r43hab644cc_1            conda-forge
   r-infer                           1.0.7           r43hc72bb7e_1            conda-forge
@@ -692,7 +692,7 @@ List of packages in environment: "/opt/conda"
   r-rcppeigen                       0.3.4.0.2       r43h9eb5c89_0            conda-forge
   r-rcurl                           1.98_1.16       r43ha5cee84_1            conda-forge
   r-readr                           2.1.5           r43h6170684_1            conda-forge
-  r-readxl                          1.4.4           r43h1bf9921_0            conda-forge
+  r-readxl                          1.4.5           r43h1bf9921_0            conda-forge
   r-recipes                         1.1.1           r43hc72bb7e_0            conda-forge
   r-rematch                         2.0.0           r43hc72bb7e_1            conda-forge
   r-rematch2                        2.1.2           r43hc72bb7e_4            conda-forge
@@ -1384,7 +1384,7 @@ Biobase          "Biobase"          "2.62.0"
 BiocGenerics     "BiocGenerics"     "0.48.1"
 BiocParallel     "BiocParallel"     "1.36.0"
 Biostrings       "Biostrings"       "2.70.1"
-bit              "bit"              "4.5.0.1"
+bit              "bit"              "4.6.0"
 bit64            "bit64"            "4.5.2"
 bitops           "bitops"           "1.0-9"
 blob             "blob"             "1.2.4"
@@ -1423,7 +1423,7 @@ cpp11            "cpp11"            "0.5.2"
 crayon           "crayon"           "1.5.3"
 credentials      "credentials"      "2.0.2"
 crosstalk        "crosstalk"        "1.2.1"
-curl             "curl"             "6.0.1"
+curl             "curl"             "6.2.1"
 cyclocomp        "cyclocomp"        "1.1.1"
 data.table       "data.table"       "1.17.0"
 datasets         "datasets"         "4.3.3"
@@ -1518,7 +1518,7 @@ htmltools        "htmltools"        "0.5.8.1"
 htmlwidgets      "htmlwidgets"      "1.6.4"
 httpuv           "httpuv"           "1.6.15"
 httr             "httr"             "1.4.7"
-httr2            "httr2"            "1.1.0"
+httr2            "httr2"            "1.1.1"
 ids              "ids"              "1.0.1"
 igraph           "igraph"           "2.0.3"
 infer            "infer"            "1.0.7"
@@ -1625,7 +1625,7 @@ RCurl            "RCurl"            "1.98-1.16"
 reactome.db      "reactome.db"      "1.86.2"
 ReactomePA       "ReactomePA"       "1.46.0"
 readr            "readr"            "2.1.5"
-readxl           "readxl"           "1.4.4"
+readxl           "readxl"           "1.4.5"
 recipes          "recipes"          "1.1.1"
 rematch          "rematch"          "2.0.0"
 rematch2         "rematch2"         "2.1.2"
