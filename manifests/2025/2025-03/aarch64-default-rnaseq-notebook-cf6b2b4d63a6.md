@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-03-21T12:25:26Z
+- Build timestamp: 2025-03-24T03:50:31Z
 - Docker image: `quay.io/fbnrst/rnaseq-notebook:cf6b2b4d63a6`
 - Docker image size: 10.7GB
 - Git commit SHA: [cf6b2b4d63a6396862e1ee1216d6f8b087ee5544](https://github.com/fbnrst/sequencing-docker-stacks/commit/cf6b2b4d63a6396862e1ee1216d6f8b087ee5544)
@@ -27,7 +27,7 @@ Python 3.12.9
     conda-build version : not installed
          python version : 3.12.9.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=neoverse_n2
+       virtual packages : __archspec=1=neoverse_n1
                           __conda=25.1.1=0
                           __glibc=2.39=0
                           __linux=6.8.0=0
@@ -95,7 +95,7 @@ List of packages in environment: "/opt/conda"
   anyio                              4.9.0           pyh29332c3_0             conda-forge
   aom                                3.9.1           hcccb83c_0               conda-forge
   archspec                           0.2.5           pyhd8ed1ab_0             conda-forge
-  argcomplete                        3.6.0           pyhd8ed1ab_0             conda-forge
+  argcomplete                        3.6.1           pyhd8ed1ab_0             conda-forge
   argon2-cffi                        23.1.0          pyhd8ed1ab_1             conda-forge
   argon2-cffi-bindings               21.2.0          py312hb2c0f52_5          conda-forge
   arrow                              1.3.0           pyhd8ed1ab_1             conda-forge
@@ -244,14 +244,14 @@ List of packages in environment: "/opt/conda"
   cycler                             0.12.1          pyhd8ed1ab_1             conda-forge
   cython                             3.0.12          py312hb75641d_0          conda-forge
   cytoolz                            1.0.1           py312h52516f5_0          conda-forge
-  dask                               2025.2.0        pyhd8ed1ab_0             conda-forge
-  dask-core                          2025.2.0        pyhd8ed1ab_0             conda-forge
+  dask                               2025.3.0        pyhd8ed1ab_0             conda-forge
+  dask-core                          2025.3.0        pyhd8ed1ab_0             conda-forge
   dav1d                              1.2.1           h31becfc_0               conda-forge
   debugpy                            1.8.13          py312h6f74592_0          conda-forge
   decorator                          5.2.1           pyhd8ed1ab_0             conda-forge
   defusedxml                         0.7.1           pyhd8ed1ab_0             conda-forge
   dill                               0.3.9           pyhd8ed1ab_1             conda-forge
-  distributed                        2025.2.0        pyhd8ed1ab_0             conda-forge
+  distributed                        2025.3.0        pyhd8ed1ab_0             conda-forge
   distro                             1.9.0           pyhd8ed1ab_1             conda-forge
   et_xmlfile                         2.0.0           pyhd8ed1ab_1             conda-forge
   exceptiongroup                     1.2.2           pyhd8ed1ab_1             conda-forge
@@ -805,7 +805,7 @@ List of packages in environment: "/opt/conda"
   r-snow                             0.4_4           r44hc72bb7e_3            conda-forge
   r-sourcetools                      0.1.7_1         r44h6170684_2            conda-forge
   r-sparsem                          1.84_2          r44h5b510ea_0            conda-forge
-  r-sparsevctrs                      0.3.1           r44hdd76399_0            conda-forge
+  r-sparsevctrs                      0.3.2           r44hdd76399_0            conda-forge
   r-squarem                          2021.1          r44hc72bb7e_3            conda-forge
   r-statmod                          1.5.0           r44h41730c0_2            conda-forge
   r-stringi                          1.8.4           r44h892b02f_3            conda-forge
@@ -919,7 +919,7 @@ List of packages in environment: "/opt/conda"
   typing-extensions                  4.12.2          hd8ed1ab_1               conda-forge
   typing_extensions                  4.12.2          pyha770c72_1             conda-forge
   typing_utils                       0.1.0           pyhd8ed1ab_1             conda-forge
-  tzdata                             2025a           h78e105d_0               conda-forge
+  tzdata                             2025b           h78e105d_0               conda-forge
   tzlocal                            5.3             py312h996f985_0          conda-forge
   unicodedata2                       16.0.0          py312hb2c0f52_0          conda-forge
   unixodbc                           2.3.12          h7b6a552_0               conda-forge
@@ -1796,7 +1796,7 @@ sourcetools          "sourcetools"          "0.1.7-1"
 SparseArray          "SparseArray"          "1.6.0"
 SparseM              "SparseM"              "1.84-2"
 sparseMatrixStats    "sparseMatrixStats"    "1.18.0"
-sparsevctrs          "sparsevctrs"          "0.3.1"
+sparsevctrs          "sparsevctrs"          "0.3.2"
 SpatialExperiment    "SpatialExperiment"    "1.16.0"
 splines              "splines"              "4.4.2"
 SQUAREM              "SQUAREM"              "2021.1"

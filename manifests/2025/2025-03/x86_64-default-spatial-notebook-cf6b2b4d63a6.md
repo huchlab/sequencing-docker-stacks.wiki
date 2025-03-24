@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-03-21T12:37:44Z
+- Build timestamp: 2025-03-24T04:01:57Z
 - Docker image: `quay.io/fbnrst/spatial-notebook:cf6b2b4d63a6`
-- Docker image size: 8.84GB
+- Docker image size: 8.87GB
 - Git commit SHA: [cf6b2b4d63a6396862e1ee1216d6f8b087ee5544](https://github.com/fbnrst/sequencing-docker-stacks/commit/cf6b2b4d63a6396862e1ee1216d6f8b087ee5544)
 - Git commit message:
 
@@ -87,7 +87,7 @@ List of packages in environment: "/opt/conda"
   _libgcc_mutex                      0.1             conda_forge                   conda-forge
   _openmp_mutex                      4.5             2_gnu                         conda-forge
   _r-mutex                           1.0.1           anacondar_1                   conda-forge
-  absl-py                            2.1.0           pyhd8ed1ab_1                  conda-forge
+  absl-py                            2.2.0           pyhd8ed1ab_0                  conda-forge
   adjusttext                         1.3.0           pyhd8ed1ab_0                  conda-forge
   aiohappyeyeballs                   2.6.1           pyhd8ed1ab_0                  conda-forge
   aiohttp                            3.11.14         py312h178313f_0               conda-forge
@@ -101,7 +101,7 @@ List of packages in environment: "/opt/conda"
   aom                                3.9.1           hac33072_0                    conda-forge
   arboreto                           0.1.6           pyh3252c3a_0                  bioconda
   archspec                           0.2.5           pyhd8ed1ab_0                  conda-forge
-  argcomplete                        3.6.0           pyhd8ed1ab_0                  conda-forge
+  argcomplete                        3.6.1           pyhd8ed1ab_0                  conda-forge
   argon2-cffi                        23.1.0          pyhd8ed1ab_1                  conda-forge
   argon2-cffi-bindings               21.2.0          py312h66e93f0_5               conda-forge
   arpack                             3.9.1           nompi_hf03ea27_102            conda-forge
@@ -240,7 +240,7 @@ List of packages in environment: "/opt/conda"
   distributed                        2024.12.1       pyhd8ed1ab_0                  conda-forge
   distro                             1.9.0           pyhd8ed1ab_1                  conda-forge
   docrep                             0.3.2           pyh44b312d_0                  conda-forge
-  dunamai                            1.23.0          pyhd8ed1ab_0                  conda-forge
+  dunamai                            1.23.1          pyhd8ed1ab_0                  conda-forge
   et_xmlfile                         2.0.0           pyhd8ed1ab_1                  conda-forge
   etils                              1.12.2          pyhd8ed1ab_0                  conda-forge
   exceptiongroup                     1.2.2           pyhd8ed1ab_1                  conda-forge
@@ -378,6 +378,7 @@ List of packages in environment: "/opt/conda"
   libcblas                           3.9.0           31_he106b2a_openblas          conda-forge
   libcrc32c                          1.1.2           h9c3ff4c_0                    conda-forge
   libcurl                            8.12.1          h332b0f4_0                    conda-forge
+  libde265                           1.0.15          h00ab1b0_0                    conda-forge
   libdeflate                         1.23            h4ddbbb0_0                    conda-forge
   libedit                            3.1.20250104    pl5321h7949ede_0              conda-forge
   libev                              4.33            hd590300_2                    conda-forge
@@ -387,7 +388,7 @@ List of packages in environment: "/opt/conda"
   libgcc                             14.2.0          h767d61c_2                    conda-forge
   libgcc-devel_linux-64              14.2.0          h9c4974d_102                  conda-forge
   libgcc-ng                          14.2.0          h69a702a_2                    conda-forge
-  libgdal-core                       3.10.2          hdafc4a8_3                    conda-forge
+  libgdal-core                       3.10.2          hae73b24_4                    conda-forge
   libgfortran                        14.2.0          h69a702a_2                    conda-forge
   libgfortran-ng                     14.2.0          h69a702a_2                    conda-forge
   libgfortran5                       14.2.0          hf1ad2bd_2                    conda-forge
@@ -397,6 +398,7 @@ List of packages in environment: "/opt/conda"
   libgoogle-cloud                    2.32.0          h804f50b_0                    conda-forge
   libgoogle-cloud-storage            2.32.0          h0121fbd_0                    conda-forge
   libgrpc                            1.67.1          hc2c308b_0                    conda-forge
+  libheif                            1.19.7          gpl_hc18d805_100              conda-forge
   libhwloc                           2.11.2          default_h0d58e46_1001         conda-forge
   libhwy                             1.1.0           h00ab1b0_0                    conda-forge
   libiconv                           1.18            h4ce23a2_1                    conda-forge
@@ -579,7 +581,7 @@ List of packages in environment: "/opt/conda"
   python-tzdata                      2025.1          pyhd8ed1ab_0                  conda-forge
   python_abi                         3.12            5_cp312                       conda-forge
   pytorch                            2.5.1           cpu_generic_py312_h3e0a26c_7  conda-forge
-  pytorch-lightning                  2.5.0.post0     pyh101cb37_0                  conda-forge
+  pytorch-lightning                  2.5.1           pyh506cb10_0                  conda-forge
   pytz                               2024.1          pyhd8ed1ab_0                  conda-forge
   pywavelets                         1.8.0           py312hc0a28a1_0               conda-forge
   pyyaml                             6.0.2           py312h178313f_2               conda-forge
@@ -876,9 +878,9 @@ List of packages in environment: "/opt/conda"
   r-spam                             2.11_1          r43h18dfbaa_0                 conda-forge
   r-sparsem                          1.84_2          r43hc4980d5_0                 conda-forge
   r-sparsesvd                        0.2_2           r43hdb488b9_2                 conda-forge
-  r-sparsevctrs                      0.3.1           r43h2b5f3a1_0                 conda-forge
+  r-sparsevctrs                      0.3.2           r43h2b5f3a1_0                 conda-forge
   r-spatstat.data                    3.1_6           r43hc72bb7e_0                 conda-forge
-  r-spatstat.explore                 3.3_4           r43h2b5f3a1_0                 conda-forge
+  r-spatstat.explore                 3.4_2           r43h2b5f3a1_0                 conda-forge
   r-spatstat.geom                    3.3_6           r43h2b5f3a1_1                 conda-forge
   r-spatstat.random                  3.3_3           r43h93ab643_0                 conda-forge
   r-spatstat.sparse                  3.1_0           r43hdb488b9_1                 conda-forge
@@ -1013,7 +1015,7 @@ List of packages in environment: "/opt/conda"
   tomli                              2.2.1           pyhd8ed1ab_1                  conda-forge
   tomlkit                            0.13.2          pyha770c72_1                  conda-forge
   toolz                              1.0.0           pyhd8ed1ab_1                  conda-forge
-  torchmetrics                       1.6.3           pyhd8ed1ab_0                  conda-forge
+  torchmetrics                       1.7.0           pyhd8ed1ab_0                  conda-forge
   tornado                            6.4.2           py312h66e93f0_0               conda-forge
   tqdm                               4.67.1          pyhd8ed1ab_1                  conda-forge
   traitlets                          5.14.3          pyhd8ed1ab_1                  conda-forge
@@ -1023,7 +1025,7 @@ List of packages in environment: "/opt/conda"
   typing-extensions                  4.12.2          hd8ed1ab_1                    conda-forge
   typing_extensions                  4.12.2          pyha770c72_1                  conda-forge
   typing_utils                       0.1.0           pyhd8ed1ab_1                  conda-forge
-  tzdata                             2025a           h78e105d_0                    conda-forge
+  tzdata                             2025b           h78e105d_0                    conda-forge
   tzlocal                            5.3             py312h7900ff3_0               conda-forge
   umap-learn                         0.5.7           py312h7900ff3_1               conda-forge
   unicodedata2                       16.0.0          py312h66e93f0_0               conda-forge
@@ -1039,6 +1041,7 @@ List of packages in environment: "/opt/conda"
   wheel                              0.45.1          pyhd8ed1ab_1                  conda-forge
   widgetsnbextension                 4.0.13          pyhd8ed1ab_1                  conda-forge
   wrapt                              1.17.2          py312h66e93f0_0               conda-forge
+  x265                               3.5             h924138e_3                    conda-forge
   xarray                             2024.9.0        pyhd8ed1ab_1                  conda-forge
   xarray-dataclasses                 1.9.1           pyhd8ed1ab_1                  conda-forge
   xarray-datatree                    0.0.14          pyhd8ed1ab_0                  conda-forge
@@ -1908,9 +1911,9 @@ SparseArray          "SparseArray"          "1.2.2"
 SparseM              "SparseM"              "1.84-2"
 sparseMatrixStats    "sparseMatrixStats"    "1.14.0"
 sparsesvd            "sparsesvd"            "0.2-2"
-sparsevctrs          "sparsevctrs"          "0.3.1"
+sparsevctrs          "sparsevctrs"          "0.3.2"
 spatstat.data        "spatstat.data"        "3.1-6"
-spatstat.explore     "spatstat.explore"     "3.3-4"
+spatstat.explore     "spatstat.explore"     "3.4-2"
 spatstat.geom        "spatstat.geom"        "3.3-6"
 spatstat.random      "spatstat.random"      "3.3-3"
 spatstat.sparse      "spatstat.sparse"      "3.1-0"
