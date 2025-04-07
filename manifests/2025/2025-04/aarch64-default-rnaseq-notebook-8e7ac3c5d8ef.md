@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-04-04T14:01:58Z
+- Build timestamp: 2025-04-07T03:49:31Z
 - Docker image: `quay.io/fbnrst/rnaseq-notebook:8e7ac3c5d8ef`
 - Docker image size: 10.7GB
 - Git commit SHA: [8e7ac3c5d8ef60181415ef60d38f482cfe9e10a1](https://github.com/fbnrst/sequencing-docker-stacks/commit/8e7ac3c5d8ef60181415ef60d38f482cfe9e10a1)
@@ -288,7 +288,7 @@ List of packages in environment: "/opt/conda"
   graphite2                          1.3.13          h2f0025b_1003            conda-forge
   graphviz                           12.0.0          h2a7c30b_0               conda-forge
   greenlet                           3.1.1           py312h6f74592_1          conda-forge
-  gseapy                             1.1.6           py312h981cfc2_0          bioconda
+  gseapy                             1.1.8           py312h981cfc2_0          bioconda
   gsl                                2.7             h294027d_0               conda-forge
   gtk2                               2.24.33         h4cb56f0_5               conda-forge
   gts                                0.7.6           he293c15_4               conda-forge
@@ -725,7 +725,7 @@ List of packages in environment: "/opt/conda"
   r-pbdzmq                           0.3_13          r44h96295fe_0            conda-forge
   r-pbkrtest                         0.5.3           r44hc72bb7e_0            conda-forge
   r-pheatmap                         1.0.12          r44hc72bb7e_5            conda-forge
-  r-pillar                           1.10.1          r44hc72bb7e_0            conda-forge
+  r-pillar                           1.10.2          r44hc72bb7e_0            conda-forge
   r-pkgbuild                         1.4.7           r44hc72bb7e_0            conda-forge
   r-pkgconfig                        2.0.3           r44hc72bb7e_4            conda-forge
   r-pkgdown                          2.1.1           r44hc72bb7e_0            conda-forge
@@ -846,7 +846,7 @@ List of packages in environment: "/opt/conda"
   r-withr                            3.0.2           r44hc72bb7e_0            conda-forge
   r-workflows                        1.2.0           r44hc72bb7e_0            conda-forge
   r-workflowsets                     1.1.0           r44h785f33e_1            conda-forge
-  r-writexl                          1.5.2           r44he45995e_0            conda-forge
+  r-writexl                          1.5.3           r44he45995e_0            conda-forge
   r-xfun                             0.52            r44h21d2c02_0            conda-forge
   r-xml                              3.99_0.17       r44hed34aec_2            conda-forge
   r-xml2                             1.3.8           r44hd000c85_0            conda-forge
@@ -1699,7 +1699,7 @@ patchwork            "patchwork"            "1.3.0"
 pbdZMQ               "pbdZMQ"               "0.3-13"
 pbkrtest             "pbkrtest"             "0.5.3"
 pheatmap             "pheatmap"             "1.0.12"
-pillar               "pillar"               "1.10.1"
+pillar               "pillar"               "1.10.2"
 pkgbuild             "pkgbuild"             "1.4.7"
 pkgconfig            "pkgconfig"            "2.0.3"
 pkgdown              "pkgdown"              "2.1.1"
@@ -1852,7 +1852,7 @@ whisker              "whisker"              "0.4.1"
 withr                "withr"                "3.0.2"
 workflows            "workflows"            "1.2.0"
 workflowsets         "workflowsets"         "1.1.0"
-writexl              "writexl"              "1.5.2"
+writexl              "writexl"              "1.5.3"
 xfun                 "xfun"                 "0.52"
 XML                  "XML"                  "3.99-0.17"
 xml2                 "xml2"                 "1.3.8"

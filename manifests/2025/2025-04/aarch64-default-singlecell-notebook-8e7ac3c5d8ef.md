@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-04-04T13:59:32Z
+- Build timestamp: 2025-04-07T03:48:50Z
 - Docker image: `quay.io/fbnrst/singlecell-notebook:8e7ac3c5d8ef`
 - Docker image size: 8.67GB
 - Git commit SHA: [8e7ac3c5d8ef60181415ef60d38f482cfe9e10a1](https://github.com/fbnrst/sequencing-docker-stacks/commit/8e7ac3c5d8ef60181415ef60d38f482cfe9e10a1)
@@ -281,7 +281,7 @@ List of packages in environment: "/opt/conda"
   graphlib-backport                  1.0.3           pyhd8ed1ab_0                  conda-forge
   greenlet                           3.1.1           py312h6f74592_1               conda-forge
   grpcio                             1.67.1          py312h5c0e79f_0               conda-forge
-  gseapy                             1.1.6           py312h981cfc2_0               bioconda
+  gseapy                             1.1.8           py312h981cfc2_0               bioconda
   gsl                                2.7             h294027d_0                    conda-forge
   gxx_impl_linux-aarch64             14.2.0          h1262d8f_2                    conda-forge
   h11                                0.14.0          pyhd8ed1ab_1                  conda-forge
@@ -946,7 +946,7 @@ List of packages in environment: "/opt/conda"
   r-withr                            3.0.2           r43hc72bb7e_0                 conda-forge
   r-workflows                        1.2.0           r43hc72bb7e_0                 conda-forge
   r-workflowsets                     1.1.0           r43h785f33e_1                 conda-forge
-  r-writexl                          1.5.2           r43he45995e_0                 conda-forge
+  r-writexl                          1.5.3           r43he45995e_0                 conda-forge
   r-xfun                             0.52            r43h21d2c02_0                 conda-forge
   r-xml                              3.99_0.17       r43hed34aec_2                 conda-forge
   r-xml2                             1.3.8           r43hd000c85_0                 conda-forge
@@ -1980,7 +1980,7 @@ whisker              "whisker"              "0.4.1"
 withr                "withr"                "3.0.2"
 workflows            "workflows"            "1.2.0"
 workflowsets         "workflowsets"         "1.1.0"
-writexl              "writexl"              "1.5.2"
+writexl              "writexl"              "1.5.3"
 xfun                 "xfun"                 "0.52"
 XML                  "XML"                  "3.99-0.17"
 xml2                 "xml2"                 "1.3.8"
