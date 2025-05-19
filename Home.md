@@ -27,8 +27,8 @@ In the tables below, each line represents:
 
 | Month                  | Builds | Images | Commits                                                                                         |
 | ---------------------- | ------ | ------ | ----------------------------------------------------------------------------------------------- |
-| [`2025-05`](./2025-05) | 0      | 20     | [3](https://github.com/fbnrst/sequencing-docker-stacks/commits/main/?since=2025-05-01&until=2025-05-31) |
+| [`2025-05`](./2025-05) | 0      | 30     | [3](https://github.com/fbnrst/sequencing-docker-stacks/commits/main/?since=2025-05-01&until=2025-05-31) |
 | [`2025-04`](./2025-04) | 0      | 110    | [18](https://github.com/fbnrst/sequencing-docker-stacks/commits/main/?since=2025-04-01&until=2025-04-30) |
 | [`2025-03`](./2025-03) | 0      | 158    | [35](https://github.com/fbnrst/sequencing-docker-stacks/commits/main/?since=2025-03-01&until=2025-03-31) |
 | [`2025-02`](./2025-02) | 0      | 32     | [36](https://github.com/fbnrst/sequencing-docker-stacks/commits/main/?since=2025-02-01&until=2025-02-28) |
-| **Total**              | 0      | 320    | [92](https://github.com/fbnrst/sequencing-docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31) |
+| **Total**              | 0      | 330    | [92](https://github.com/fbnrst/sequencing-docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31) |
