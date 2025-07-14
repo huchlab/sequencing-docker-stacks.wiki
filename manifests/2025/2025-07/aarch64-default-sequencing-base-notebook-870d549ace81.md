@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-07-11T08:30:51Z
+- Build timestamp: 2025-07-14T04:11:02Z
 - Docker image: `quay.io/fbnrst/sequencing-base-notebook:870d549ace81`
 - Docker image size: 6.89GB
 - Git commit SHA: [870d549ace814069bb769cc65076d9b8d73374c1](https://github.com/fbnrst/sequencing-docker-stacks/commit/870d549ace814069bb769cc65076d9b8d73374c1)

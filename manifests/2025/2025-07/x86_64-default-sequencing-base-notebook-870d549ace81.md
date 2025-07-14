@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-07-11T08:31:18Z
+- Build timestamp: 2025-07-14T04:12:57Z
 - Docker image: `quay.io/fbnrst/sequencing-base-notebook:870d549ace81`
 - Docker image size: 6.81GB
 - Git commit SHA: [870d549ace814069bb769cc65076d9b8d73374c1](https://github.com/fbnrst/sequencing-docker-stacks/commit/870d549ace814069bb769cc65076d9b8d73374c1)
@@ -44,7 +44,7 @@ Python 3.12.11
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.11.0-1015-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.0
+             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.11.0-1018-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False

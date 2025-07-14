@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-07-11T08:45:29Z
+- Build timestamp: 2025-07-14T04:24:06Z
 - Docker image: `quay.io/fbnrst/singlecell-notebook:870d549ace81`
 - Docker image size: 9.48GB
 - Git commit SHA: [870d549ace814069bb769cc65076d9b8d73374c1](https://github.com/fbnrst/sequencing-docker-stacks/commit/870d549ace814069bb769cc65076d9b8d73374c1)
@@ -2005,7 +2005,7 @@ ROCR                 "ROCR"                 "1.0-11"
 RODBC                "RODBC"                "1.3-25"
 roxygen2             "roxygen2"             "7.3.2"
 rpart                "rpart"                "4.1.24"
-rprojroot            "rprojroot"            "2.0.4"
+rprojroot            "rprojroot"            "2.1.0"
 rsample              "rsample"              "1.3.0"
 RSpectra             "RSpectra"             "0.16-2"
 RSQLite              "RSQLite"              "2.4.1"

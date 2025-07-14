@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-07-11T08:43:02Z
+- Build timestamp: 2025-07-14T04:25:38Z
 - Docker image: `quay.io/fbnrst/singlecell-notebook:870d549ace81`
 - Docker image size: 9.26GB
 - Git commit SHA: [870d549ace814069bb769cc65076d9b8d73374c1](https://github.com/fbnrst/sequencing-docker-stacks/commit/870d549ace814069bb769cc65076d9b8d73374c1)
@@ -44,7 +44,7 @@ Python 3.12.11
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.11.0-1015-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.0
+             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.11.0-1018-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -303,7 +303,7 @@ List of packages in environment: "/opt/conda"
   h5py                               3.14.0          nompi_py312h3faca00_100       conda-forge
   harfbuzz                           11.2.1          h3beb420_0                    conda-forge
   harmonypy                          0.0.10          pyhdfd78af_0                  bioconda
-  hdf5                               1.14.6          mpi_openmpi_h39ae36c_1        conda-forge
+  hdf5                               1.14.6          mpi_openmpi_h4fb29d0_2        conda-forge
   hnswlib                            0.8.0           py312hc39e661_0               conda-forge
   hpack                              4.1.0           pyhd8ed1ab_0                  conda-forge
   httpcore                           1.0.9           pyh29332c3_0                  conda-forge
@@ -462,7 +462,7 @@ List of packages in environment: "/opt/conda"
   libsystemd0                        257.7           h4e0b6ca_0                    conda-forge
   libthrift                          0.21.0          h0e7cc3e_0                    conda-forge
   libtiff                            4.7.0           hf01ce69_5                    conda-forge
-  libtorch                           2.7.1           cpu_generic_hd123cff_1        conda-forge
+  libtorch                           2.7.1           cpu_generic_hd123cff_2        conda-forge
   libudev1                           257.7           hbe16f8c_0                    conda-forge
   libumfpack                         6.3.5           heb53515_7100102              conda-forge
   libunistring                       0.9.10          h7f98852_0                    conda-forge
@@ -640,7 +640,7 @@ List of packages in environment: "/opt/conda"
   python-tzdata                      2025.2          pyhd8ed1ab_0                  conda-forge
   python-utils                       3.9.1           pyhff2d567_1                  conda-forge
   python_abi                         3.12            7_cp312                       conda-forge
-  pytorch                            2.7.1           cpu_generic_py312_hf21a831_1  conda-forge
+  pytorch                            2.7.1           cpu_generic_py312_hf21a831_2  conda-forge
   pytorch-lightning                  2.5.2           pyh2a12c56_0                  conda-forge
   pytz                               2025.2          pyhd8ed1ab_0                  conda-forge
   pywavelets                         1.8.0           py312hc0a28a1_0               conda-forge
@@ -2005,7 +2005,7 @@ ROCR                 "ROCR"                 "1.0-11"
 RODBC                "RODBC"                "1.3-25"
 roxygen2             "roxygen2"             "7.3.2"
 rpart                "rpart"                "4.1.24"
-rprojroot            "rprojroot"            "2.0.4"
+rprojroot            "rprojroot"            "2.1.0"
 rsample              "rsample"              "1.3.0"
 RSpectra             "RSpectra"             "0.16-2"
 RSQLite              "RSQLite"              "2.4.1"

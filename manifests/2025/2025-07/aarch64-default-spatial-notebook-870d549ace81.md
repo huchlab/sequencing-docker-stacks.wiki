@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-07-11T09:01:15Z
+- Build timestamp: 2025-07-14T04:39:19Z
 - Docker image: `quay.io/fbnrst/spatial-notebook:870d549ace81`
 - Docker image size: 12.1GB
 - Git commit SHA: [870d549ace814069bb769cc65076d9b8d73374c1](https://github.com/fbnrst/sequencing-docker-stacks/commit/870d549ace814069bb769cc65076d9b8d73374c1)
@@ -444,8 +444,8 @@ List of packages in environment: "/opt/conda"
   libcblas                              3.9.0           32_hab92f65_openblas          conda-forge
   libccolamd                            3.3.4           ss783_h1d14f1e                conda-forge
   libcholmod                            5.3.0           ss783_h9d02955                conda-forge
-  libclang-cpp20.1                      20.1.7          default_h7d4303a_0            conda-forge
-  libclang13                            20.1.7          default_h9e36cb9_0            conda-forge
+  libclang-cpp20.1                      20.1.8          default_hf07bfb7_0            conda-forge
+  libclang13                            20.1.8          default_h173080d_0            conda-forge
   libcolamd                             3.3.4           ss783_h1d14f1e                conda-forge
   libcrc32c                             1.1.2           h01db608_0                    conda-forge
   libcups                               2.3.3           h5cdc715_5                    conda-forge
@@ -589,7 +589,7 @@ List of packages in environment: "/opt/conda"
   make                                  4.4.1           h2a6d0cb_2                    conda-forge
   mako                                  1.3.10          pyhd8ed1ab_0                  conda-forge
   mamba                                 2.2.0           h98989f4_0                    conda-forge
-  mapclassify                           2.9.0           pyhd8ed1ab_0                  conda-forge
+  mapclassify                           2.10.0          pyhd8ed1ab_1                  conda-forge
   markdown                              3.8.2           pyhd8ed1ab_0                  conda-forge
   markdown-it-py                        3.0.0           pyhd8ed1ab_1                  conda-forge
   markupsafe                            3.0.2           py312h74ce7d3_1               conda-forge
@@ -1209,7 +1209,7 @@ List of packages in environment: "/opt/conda"
   rpy2                                  3.5.11          py312r43h3e17d05_3            conda-forge
   ruamel.yaml                           0.18.14         py312hb2c0f52_0               conda-forge
   ruamel.yaml.clib                      0.2.8           py312hb2c0f52_1               conda-forge
-  ruff                                  0.12.2          h4384887_0                    conda-forge
+  ruff                                  0.12.3          ha8c5b7e_0                    conda-forge
   s2n                                   1.5.11          h3caee7a_0                    conda-forge
   s3fs                                  2025.5.1        pypi_0                        pypi
   scalapack                             2.2.0           h06dcbe5_4                    conda-forge
@@ -2213,7 +2213,7 @@ ROCR                 "ROCR"                 "1.0-11"
 RODBC                "RODBC"                "1.3-25"
 roxygen2             "roxygen2"             "7.3.2"
 rpart                "rpart"                "4.1.24"
-rprojroot            "rprojroot"            "2.0.4"
+rprojroot            "rprojroot"            "2.1.0"
 rsample              "rsample"              "1.3.0"
 RSpectra             "RSpectra"             "0.16-2"
 RSQLite              "RSQLite"              "2.4.1"

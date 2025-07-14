@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-07-11T09:07:25Z
+- Build timestamp: 2025-07-14T04:45:10Z
 - Docker image: `quay.io/fbnrst/multiomics-notebook:870d549ace81`
 - Docker image size: 9.65GB
 - Git commit SHA: [870d549ace814069bb769cc65076d9b8d73374c1](https://github.com/fbnrst/sequencing-docker-stacks/commit/870d549ace814069bb769cc65076d9b8d73374c1)
@@ -1848,7 +1848,7 @@ htmltools            "htmltools"            "0.5.8.1"
 htmlwidgets          "htmlwidgets"          "1.6.4"
 httpuv               "httpuv"               "1.6.16"
 httr                 "httr"                 "1.4.7"
-httr2                "httr2"                "1.1.2"
+httr2                "httr2"                "1.2.0"
 ica                  "ica"                  "1.0-3"
 ids                  "ids"                  "1.0.1"
 igraph               "igraph"               "2.1.4"
@@ -2008,7 +2008,7 @@ ROCR                 "ROCR"                 "1.0-11"
 RODBC                "RODBC"                "1.3-26"
 roxygen2             "roxygen2"             "7.3.2"
 rpart                "rpart"                "4.1.24"
-rprojroot            "rprojroot"            "2.0.4"
+rprojroot            "rprojroot"            "2.1.0"
 rsample              "rsample"              "1.3.0"
 RSpectra             "RSpectra"             "0.16-2"
 RSQLite              "RSQLite"              "2.4.1"
@@ -2056,7 +2056,7 @@ spatstat.explore     "spatstat.explore"     "3.4-3"
 spatstat.geom        "spatstat.geom"        "3.4-1"
 spatstat.random      "spatstat.random"      "3.4-1"
 spatstat.sparse      "spatstat.sparse"      "3.1-0"
-spatstat.univar      "spatstat.univar"      "3.1-3"
+spatstat.univar      "spatstat.univar"      "3.1-4"
 spatstat.utils       "spatstat.utils"       "3.1-4"
 splines              "splines"              "4.3.3"
 SQUAREM              "SQUAREM"              "2021.1"
@@ -2103,7 +2103,7 @@ vipor                "vipor"                "0.4.7"
 viridis              "viridis"              "0.6.5"
 viridisLite          "viridisLite"          "0.4.2"
 vroom                "vroom"                "1.6.5"
-waldo                "waldo"                "0.6.1"
+waldo                "waldo"                "0.6.2"
 warp                 "warp"                 "0.2.1"
 whisker              "whisker"              "0.4.1"
 withr                "withr"                "3.0.2"

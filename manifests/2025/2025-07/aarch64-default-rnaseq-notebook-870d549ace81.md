@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-07-11T08:45:27Z
+- Build timestamp: 2025-07-14T04:24:50Z
 - Docker image: `quay.io/fbnrst/rnaseq-notebook:870d549ace81`
 - Docker image size: 11.1GB
 - Git commit SHA: [870d549ace814069bb769cc65076d9b8d73374c1](https://github.com/fbnrst/sequencing-docker-stacks/commit/870d549ace814069bb769cc65076d9b8d73374c1)
@@ -700,7 +700,7 @@ List of packages in environment: "/opt/conda"
   r-htmlwidgets                      1.6.4           r44h785f33e_3            conda-forge
   r-httpuv                           1.6.15          r44h6170684_1            conda-forge
   r-httr                             1.4.7           r44hc72bb7e_1            conda-forge
-  r-httr2                            1.1.2           r44hc72bb7e_0            conda-forge
+  r-httr2                            1.2.0           r44hc72bb7e_0            conda-forge
   r-ids                              1.0.1           r44hc72bb7e_4            conda-forge
   r-igraph                           2.0.3           r44hab644cc_1            conda-forge
   r-infer                            1.0.9           r44hc72bb7e_0            conda-forge
@@ -843,7 +843,7 @@ List of packages in environment: "/opt/conda"
   r-rodbc                            1.3_25          r44habd023f_0            conda-forge
   r-roxygen2                         7.3.2           r44h6170684_1            conda-forge
   r-rpart                            4.1.24          r44hdd76399_0            conda-forge
-  r-rprojroot                        2.0.4           r44hc72bb7e_1            conda-forge
+  r-rprojroot                        2.1.0           r44hc72bb7e_0            conda-forge
   r-rsample                          1.3.0           r44hc72bb7e_0            conda-forge
   r-rsqlite                          2.4.1           r44h21d2c02_0            conda-forge
   r-rstatix                          0.7.2           r44hc72bb7e_2            conda-forge
@@ -900,7 +900,7 @@ List of packages in environment: "/opt/conda"
   r-viridis                          0.6.5           r44hc72bb7e_1            conda-forge
   r-viridislite                      0.4.2           r44hc72bb7e_2            conda-forge
   r-vroom                            1.6.5           r44h6170684_1            conda-forge
-  r-waldo                            0.6.1           r44hc72bb7e_0            conda-forge
+  r-waldo                            0.6.2           r44hc72bb7e_0            conda-forge
   r-warp                             0.2.1           r44hc1cf72c_1            conda-forge
   r-whisker                          0.4.1           r44hc72bb7e_2            conda-forge
   r-withr                            3.0.2           r44hc72bb7e_0            conda-forge
@@ -1719,7 +1719,7 @@ htmltools            "htmltools"            "0.5.8.1"
 htmlwidgets          "htmlwidgets"          "1.6.4"
 httpuv               "httpuv"               "1.6.15"
 httr                 "httr"                 "1.4.7"
-httr2                "httr2"                "1.1.2"
+httr2                "httr2"                "1.2.0"
 ids                  "ids"                  "1.0.1"
 igraph               "igraph"               "2.0.3"
 infer                "infer"                "1.0.9"
@@ -1879,7 +1879,7 @@ RobustRankAggreg     "RobustRankAggreg"     "1.2.1"
 RODBC                "RODBC"                "1.3-25"
 roxygen2             "roxygen2"             "7.3.2"
 rpart                "rpart"                "4.1.24"
-rprojroot            "rprojroot"            "2.0.4"
+rprojroot            "rprojroot"            "2.1.0"
 rsample              "rsample"              "1.3.0"
 Rsamtools            "Rsamtools"            "2.22.0"
 RSQLite              "RSQLite"              "2.4.1"
@@ -1961,7 +1961,7 @@ viridis              "viridis"              "0.6.5"
 viridisLite          "viridisLite"          "0.4.2"
 vroom                "vroom"                "1.6.5"
 vsn                  "vsn"                  "3.74.0"
-waldo                "waldo"                "0.6.1"
+waldo                "waldo"                "0.6.2"
 warp                 "warp"                 "0.2.1"
 whisker              "whisker"              "0.4.1"
 withr                "withr"                "3.0.2"
