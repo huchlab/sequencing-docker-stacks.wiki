@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-06T10:31:28Z
+- Build timestamp: 2025-08-11T04:16:20Z
 - Docker image: `quay.io/huchlab/sequencing-base-notebook:f9955b2299c9`
 - Docker image size: 7.22GB
 - Git commit SHA: [f9955b2299c9293c6c9efd07af1f5223793c47b4](https://github.com/huchlab/sequencing-docker-stacks/commit/f9955b2299c9293c6c9efd07af1f5223793c47b4)
@@ -559,7 +559,7 @@ List of packages in environment: "/opt/conda"
   r-ggally                           2.3.0           r44hc72bb7e_0            conda-forge
   r-ggplot2                          3.5.2           r44hc72bb7e_0            conda-forge
   r-ggpubr                           0.6.1           r44hc72bb7e_0            conda-forge
-  r-ggrepel                          0.9.6           r44h93ab643_0            conda-forge
+  r-ggrepel                          0.9.6           r44h3697838_1            conda-forge
   r-ggsci                            3.2.0           r44hc72bb7e_1            conda-forge
   r-ggsignif                         0.6.4           r44hc72bb7e_2            conda-forge
   r-ggstats                          0.10.0          r44hc72bb7e_0            conda-forge
@@ -628,7 +628,7 @@ List of packages in environment: "/opt/conda"
   r-microbenchmark                   1.5.0           r44h2b5f3a1_0            conda-forge
   r-mime                             0.13            r44h2b5f3a1_0            conda-forge
   r-miniui                           0.1.2           r44hc72bb7e_0            conda-forge
-  r-minqa                            1.2.8           r44ha936806_0            conda-forge
+  r-minqa                            1.2.8           r44ha36cffa_1            conda-forge
   r-modeldata                        1.5.0           r44hc72bb7e_0            conda-forge
   r-modelenv                         0.2.0           r44hc72bb7e_0            conda-forge
   r-modelmetrics                     1.2.2.2         r44h0d4f4ea_4            conda-forge

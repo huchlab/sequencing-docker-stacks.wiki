@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-06T10:44:30Z
+- Build timestamp: 2025-08-11T04:30:02Z
 - Docker image: `quay.io/huchlab/rnaseq-notebook:f9955b2299c9`
 - Docker image size: 10.7GB
 - Git commit SHA: [f9955b2299c9293c6c9efd07af1f5223793c47b4](https://github.com/huchlab/sequencing-docker-stacks/commit/f9955b2299c9293c6c9efd07af1f5223793c47b4)
@@ -449,7 +449,7 @@ List of packages in environment: "/opt/conda"
   libwebp-base                       1.6.0           hd42ef1d_0               conda-forge
   libxcb                             1.17.0          h8a09558_0               conda-forge
   libxcrypt                          4.4.36          hd590300_1               conda-forge
-  libxkbcommon                       1.10.0          h65c71a3_0               conda-forge
+  libxkbcommon                       1.11.0          he8b52b9_0               conda-forge
   libxml2                            2.13.8          h4bc477f_0               conda-forge
   libzlib                            1.3.1           hb9d3cd8_2               conda-forge
   libzopfli                          1.0.3           h9c3ff4c_0               conda-forge
@@ -670,7 +670,7 @@ List of packages in environment: "/opt/conda"
   r-ggplotify                        0.1.2           r44hc72bb7e_1            conda-forge
   r-ggpubr                           0.6.1           r44hc72bb7e_0            conda-forge
   r-ggraph                           2.2.1           r44h93ab643_1            conda-forge
-  r-ggrepel                          0.9.6           r44h93ab643_0            conda-forge
+  r-ggrepel                          0.9.6           r44h3697838_1            conda-forge
   r-ggsci                            3.2.0           r44hc72bb7e_1            conda-forge
   r-ggsignif                         0.6.4           r44hc72bb7e_2            conda-forge
   r-ggstats                          0.10.0          r44hc72bb7e_0            conda-forge
@@ -706,7 +706,7 @@ List of packages in environment: "/opt/conda"
   r-httr                             1.4.7           r44hc72bb7e_1            conda-forge
   r-httr2                            1.2.1           r44hc72bb7e_0            conda-forge
   r-ids                              1.0.1           r44hc72bb7e_4            conda-forge
-  r-igraph                           2.0.3           r44hadbbdbc_2            conda-forge
+  r-igraph                           2.1.4           r44hadbbdbc_0            conda-forge
   r-infer                            1.0.9           r44hc72bb7e_0            conda-forge
   r-ini                              0.3.1           r44hc72bb7e_1006         conda-forge
   r-interp                           1.1_6           r44ha936806_1            conda-forge
@@ -754,7 +754,7 @@ List of packages in environment: "/opt/conda"
   r-microbenchmark                   1.5.0           r44h2b5f3a1_0            conda-forge
   r-mime                             0.13            r44h2b5f3a1_0            conda-forge
   r-miniui                           0.1.2           r44hc72bb7e_0            conda-forge
-  r-minqa                            1.2.8           r44ha936806_0            conda-forge
+  r-minqa                            1.2.8           r44ha36cffa_1            conda-forge
   r-mixsqp                           0.3_54          r44hb79369c_3            conda-forge
   r-modeldata                        1.5.0           r44hc72bb7e_0            conda-forge
   r-modelenv                         0.2.0           r44hc72bb7e_0            conda-forge
@@ -1732,7 +1732,7 @@ httpuv               "httpuv"               "1.6.15"
 httr                 "httr"                 "1.4.7"
 httr2                "httr2"                "1.2.1"
 ids                  "ids"                  "1.0.1"
-igraph               "igraph"               "2.0.3"
+igraph               "igraph"               "2.1.4"
 infer                "infer"                "1.0.9"
 ini                  "ini"                  "0.3.1"
 interp               "interp"               "1.1-6"
