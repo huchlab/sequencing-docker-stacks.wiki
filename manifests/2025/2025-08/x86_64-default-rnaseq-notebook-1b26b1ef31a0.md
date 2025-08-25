@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-19T10:49:50Z
+- Build timestamp: 2025-08-25T04:15:22Z
 - Docker image: `quay.io/huchlab/rnaseq-notebook:1b26b1ef31a0`
 - Docker image size: 10.7GB
 - Git commit SHA: [1b26b1ef31a01f846a9db9a8e1775a264e32ea18](https://github.com/huchlab/sequencing-docker-stacks/commit/1b26b1ef31a01f846a9db9a8e1775a264e32ea18)
@@ -89,7 +89,7 @@ List of packages in environment: "/opt/conda"
   _libgcc_mutex                      0.1             conda_forge              conda-forge
   _openmp_mutex                      4.5             2_gnu                    conda-forge
   _r-mutex                           1.0.1           anacondar_1              conda-forge
-  adwaita-icon-theme                 48.1            unix_0                   conda-forge
+  adwaita-icon-theme                 48.1            unix_1                   conda-forge
   aiohappyeyeballs                   2.6.1           pyhd8ed1ab_0             conda-forge
   aiohttp                            3.12.15         py312h8a5da7c_0          conda-forge
   aiosignal                          1.4.0           pyhd8ed1ab_0             conda-forge
@@ -322,7 +322,7 @@ List of packages in environment: "/opt/conda"
   idna                               3.10            pyhd8ed1ab_1             conda-forge
   imagecodecs                        2025.8.2        py312heeb16e9_0          conda-forge
   imageio                            2.37.0          pyhfb79c49_0             conda-forge
-  imagemagick                        7.1.2_1         imagemagick_h9076abd_0   conda-forge
+  imagemagick                        7.1.2_2         imagemagick_h9076abd_0   conda-forge
   importlib-metadata                 8.7.0           pyhe01879c_1             conda-forge
   ipykernel                          6.30.1          pyh82676e8_0             conda-forge
   ipympl                             0.9.7           pyhd8ed1ab_1             conda-forge
@@ -425,6 +425,7 @@ List of packages in environment: "/opt/conda"
   libnsl                             2.0.1           hb9d3cd8_1               conda-forge
   libopenblas                        0.3.30          pthreads_h94d23a6_1      conda-forge
   libopengl                          1.7.0           ha4b6fd6_2               conda-forge
+  libopengl-devel                    1.7.0           ha4b6fd6_2               conda-forge
   libopentelemetry-cpp               1.21.0          hb9b0907_1               conda-forge
   libopentelemetry-cpp-headers       1.21.0          ha770c72_1               conda-forge
   libparquet                         21.0.0          h790f06f_1_cpu           conda-forge
@@ -538,7 +539,7 @@ List of packages in environment: "/opt/conda"
   pydantic-core                      2.33.2          py312h680f630_0          conda-forge
   pygments                           2.19.2          pyhd8ed1ab_0             conda-forge
   pyjwt                              2.10.1          pyhd8ed1ab_0             conda-forge
-  pyopengl                           3.1.9           pyhd8ed1ab_0             conda-forge
+  pyopengl                           3.1.10          pyh0d859eb_1             conda-forge
   pyparsing                          3.2.3           pyhe01879c_2             conda-forge
   pysocks                            1.7.1           pyha55dd90_7             conda-forge
   pytables                           3.10.2          py312h09a4e84_6          conda-forge
@@ -662,7 +663,7 @@ List of packages in environment: "/opt/conda"
   r-generics                         0.1.4           r44hc72bb7e_0            conda-forge
   r-gert                             2.1.5           r44h5e22a44_0            conda-forge
   r-getoptlong                       1.0.5           r44hc72bb7e_3            conda-forge
-  r-ggally                           2.3.0           r44hc72bb7e_0            conda-forge
+  r-ggally                           2.4.0           r44hc72bb7e_0            conda-forge
   r-ggforce                          0.5.0           r44h93ab643_0            conda-forge
   r-ggfun                            0.2.0           r44hc72bb7e_0            conda-forge
   r-ggnewscale                       0.5.2           r44hc72bb7e_0            conda-forge
@@ -829,7 +830,7 @@ List of packages in environment: "/opt/conda"
   r-readxl                           1.4.5           r44h328fee5_0            conda-forge
   r-recipes                          1.3.1           r44hc72bb7e_0            conda-forge
   r-reformulas                       0.4.1           r44hc72bb7e_0            conda-forge
-  r-remacor                          0.0.18          r44hc2d650c_2            conda-forge
+  r-remacor                          0.0.20          r44h3704496_0            conda-forge
   r-rematch                          2.0.0           r44hc72bb7e_1            conda-forge
   r-rematch2                         2.1.2           r44hc72bb7e_4            conda-forge
   r-remotes                          2.5.0           r44hc72bb7e_1            conda-forge
@@ -921,7 +922,7 @@ List of packages in environment: "/opt/conda"
   r-xts                              0.14.1          r44h2b5f3a1_0            conda-forge
   r-yaml                             2.3.10          r44hdb488b9_0            conda-forge
   r-yardstick                        1.3.2           r44h2b5f3a1_0            conda-forge
-  r-yulab.utils                      0.2.0           r44hc72bb7e_0            conda-forge
+  r-yulab.utils                      0.2.1           r44hc72bb7e_0            conda-forge
   r-zip                              2.3.3           r44h2b5f3a1_0            conda-forge
   r-zoo                              1.8_14          r44h2b5f3a1_0            conda-forge
   rav1e                              0.7.1           h8fae777_3               conda-forge
@@ -1672,7 +1673,7 @@ GenomicFeatures      "GenomicFeatures"      "1.58.0"
 GenomicRanges        "GenomicRanges"        "1.58.0"
 gert                 "gert"                 "2.1.5"
 GetoptLong           "GetoptLong"           "1.0.5"
-GGally               "GGally"               "2.3.0"
+GGally               "GGally"               "2.4.0"
 ggforce              "ggforce"              "0.5.0"
 ggfun                "ggfun"                "0.2.0"
 ggnewscale           "ggnewscale"           "0.5.2"
@@ -1865,7 +1866,7 @@ readr                "readr"                "2.1.5"
 readxl               "readxl"               "1.4.5"
 recipes              "recipes"              "1.3.1"
 reformulas           "reformulas"           "0.4.1"
-remaCor              "remaCor"              "0.0.18"
+remaCor              "remaCor"              "0.0.20"
 rematch              "rematch"              "2.0.0"
 rematch2             "rematch2"             "2.1.2"
 remotes              "remotes"              "2.5.0"
@@ -1987,7 +1988,7 @@ xts                  "xts"                  "0.14.1"
 XVector              "XVector"              "0.46.0"
 yaml                 "yaml"                 "2.3.10"
 yardstick            "yardstick"            "1.3.2"
-yulab.utils          "yulab.utils"          "0.2.0"
+yulab.utils          "yulab.utils"          "0.2.1"
 zip                  "zip"                  "2.3.3"
 zlibbioc             "zlibbioc"             "1.52.0"
 zoo                  "zoo"                  "1.8-14"

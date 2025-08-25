@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-19T10:28:12Z
+- Build timestamp: 2025-08-25T03:58:38Z
 - Docker image: `quay.io/huchlab/sequencing-base-notebook:1b26b1ef31a0`
 - Docker image size: 7.18GB
 - Git commit SHA: [1b26b1ef31a01f846a9db9a8e1775a264e32ea18](https://github.com/huchlab/sequencing-docker-stacks/commit/1b26b1ef31a01f846a9db9a8e1775a264e32ea18)
@@ -342,6 +342,7 @@ List of packages in environment: "/opt/conda"
   libnsl                             2.0.1           hb9d3cd8_1               conda-forge
   libopenblas                        0.3.30          pthreads_h94d23a6_1      conda-forge
   libopengl                          1.7.0           ha4b6fd6_2               conda-forge
+  libopengl-devel                    1.7.0           ha4b6fd6_2               conda-forge
   libopentelemetry-cpp               1.21.0          hb9b0907_1               conda-forge
   libopentelemetry-cpp-headers       1.21.0          ha770c72_1               conda-forge
   libparquet                         21.0.0          h790f06f_1_cpu           conda-forge
@@ -451,7 +452,7 @@ List of packages in environment: "/opt/conda"
   pydantic-core                      2.33.2          py312h680f630_0          conda-forge
   pygments                           2.19.2          pyhd8ed1ab_0             conda-forge
   pyjwt                              2.10.1          pyhd8ed1ab_0             conda-forge
-  pyopengl                           3.1.9           pyhd8ed1ab_0             conda-forge
+  pyopengl                           3.1.10          pyh0d859eb_1             conda-forge
   pyparsing                          3.2.3           pyhe01879c_2             conda-forge
   pysocks                            1.7.1           pyha55dd90_7             conda-forge
   pytables                           3.10.2          py312h09a4e84_6          conda-forge
@@ -556,7 +557,7 @@ List of packages in environment: "/opt/conda"
   r-generics                         0.1.4           r44hc72bb7e_0            conda-forge
   r-gert                             2.1.5           r44h5e22a44_0            conda-forge
   r-getoptlong                       1.0.5           r44hc72bb7e_3            conda-forge
-  r-ggally                           2.3.0           r44hc72bb7e_0            conda-forge
+  r-ggally                           2.4.0           r44hc72bb7e_0            conda-forge
   r-ggplot2                          3.5.2           r44hc72bb7e_0            conda-forge
   r-ggpubr                           0.6.1           r44hc72bb7e_0            conda-forge
   r-ggrepel                          0.9.6           r44h3697838_1            conda-forge
@@ -1475,7 +1476,7 @@ GenomeInfoDbData     "GenomeInfoDbData"     "1.2.13"
 GenomicRanges        "GenomicRanges"        "1.58.0"
 gert                 "gert"                 "2.1.5"
 GetoptLong           "GetoptLong"           "1.0.5"
-GGally               "GGally"               "2.3.0"
+GGally               "GGally"               "2.4.0"
 ggplot2              "ggplot2"              "3.5.2"
 ggpubr               "ggpubr"               "0.6.1"
 ggrepel              "ggrepel"              "0.9.6"
