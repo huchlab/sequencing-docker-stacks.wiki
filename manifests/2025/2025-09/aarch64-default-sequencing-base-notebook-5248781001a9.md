@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-09-13T23:51:03Z
+- Build timestamp: 2025-09-15T03:45:26Z
 - Docker image: `quay.io/huchlab/sequencing-base-notebook:5248781001a9`
 - Docker image size: 7.35GB
 - Git commit SHA: [5248781001a9d3f3db56f0329a36e1fa35f874fb](https://github.com/huchlab/sequencing-docker-stacks/commit/5248781001a9d3f3db56f0329a36e1fa35f874fb)
@@ -487,7 +487,7 @@ List of packages in environment: "/opt/conda"
   r-cards                            0.7.0           r44hc72bb7e_1            conda-forge
   r-caret                            6.0_94          r44hc1cf72c_2            conda-forge
   r-cellranger                       1.1.0           r44hc72bb7e_1007         conda-forge
-  r-circlize                         0.4.16          r44hc72bb7e_1            conda-forge
+  r-circlize                         0.4.16          r44hc72bb7e_2            conda-forge
   r-class                            7.3_23          r44hdd76399_0            conda-forge
   r-cli                              3.6.5           r44h21d2c02_0            conda-forge
   r-clipr                            0.8.0           r44hc72bb7e_3            conda-forge
@@ -574,7 +574,7 @@ List of packages in environment: "/opt/conda"
   r-gtable                           0.3.6           r44hc72bb7e_0            conda-forge
   r-gtools                           3.9.5           r44h0557e7b_2            conda-forge
   r-hardhat                          1.4.2           r44hc72bb7e_0            conda-forge
-  r-harrypotter                      2.1.1           r44hc72bb7e_4            conda-forge
+  r-harrypotter                      2.1.1           r44hc72bb7e_5            conda-forge
   r-haven                            2.5.5           r44hb62f08c_0            conda-forge
   r-hexbin                           1.28.5          r44h6e524ba_0            conda-forge
   r-highr                            0.11            r44hc72bb7e_1            conda-forge
@@ -639,7 +639,7 @@ List of packages in environment: "/opt/conda"
   r-oompabase                        3.2.10          r44hc72bb7e_0            conda-forge
   r-openssl                          2.3.3           r44hdd99bf7_0            conda-forge
   r-paletteer                        1.6.0           r44hc72bb7e_1            conda-forge
-  r-palr                             0.4.0           r44hc72bb7e_1            conda-forge
+  r-palr                             0.4.0           r44hc72bb7e_2            conda-forge
   r-pals                             1.10            r44hc72bb7e_0            conda-forge
   r-paralleldist                     0.2.6           r44h9eb5c89_3            conda-forge
   r-parallelly                       1.45.1          r44h0557e7b_0            conda-forge

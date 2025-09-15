@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-09-14T00:29:34Z
+- Build timestamp: 2025-09-15T04:32:26Z
 - Docker image: `quay.io/huchlab/spatial-notebook:5248781001a9`
 - Docker image size: 10.5GB
 - Git commit SHA: [5248781001a9d3f3db56f0329a36e1fa35f874fb](https://github.com/huchlab/sequencing-docker-stacks/commit/5248781001a9d3f3db56f0329a36e1fa35f874fb)
@@ -687,7 +687,7 @@ List of packages in environment: "/opt/conda"
   r-caret                            6.0_94          r44hdb488b9_2                 conda-forge
   r-catools                          1.18.3          r44h3697838_1                 conda-forge
   r-cellranger                       1.1.0           r44hc72bb7e_1007              conda-forge
-  r-circlize                         0.4.16          r44hc72bb7e_1                 conda-forge
+  r-circlize                         0.4.16          r44hc72bb7e_2                 conda-forge
   r-class                            7.3_23          r44h2b5f3a1_0                 conda-forge
   r-cli                              3.6.5           r44h93ab643_0                 conda-forge
   r-clipr                            0.8.0           r44hc72bb7e_3                 conda-forge
@@ -766,7 +766,7 @@ List of packages in environment: "/opt/conda"
   r-ggbeeswarm                       0.7.2           r44hc72bb7e_3                 conda-forge
   r-ggplot2                          3.5.2           r44hc72bb7e_0                 conda-forge
   r-ggpubr                           0.6.1           r44hc72bb7e_1                 conda-forge
-  r-ggrastr                          1.0.2           r44hc72bb7e_2                 conda-forge
+  r-ggrastr                          1.0.2           r44hc72bb7e_3                 conda-forge
   r-ggrepel                          0.9.6           r44h3697838_2                 conda-forge
   r-ggridges                         0.5.7           r44hc72bb7e_1                 conda-forge
   r-ggsci                            3.2.0           r44hc72bb7e_2                 conda-forge
@@ -789,7 +789,7 @@ List of packages in environment: "/opt/conda"
   r-gtable                           0.3.6           r44hc72bb7e_0                 conda-forge
   r-gtools                           3.9.5           r44h54b55ab_2                 conda-forge
   r-hardhat                          1.4.2           r44hc72bb7e_0                 conda-forge
-  r-harrypotter                      2.1.1           r44hc72bb7e_4                 conda-forge
+  r-harrypotter                      2.1.1           r44hc72bb7e_5                 conda-forge
   r-haven                            2.5.5           r44h6d565e7_0                 conda-forge
   r-here                             1.0.1           r44hc72bb7e_4                 conda-forge
   r-hexbin                           1.28.5          r44hb67ce94_0                 conda-forge
@@ -865,7 +865,7 @@ List of packages in environment: "/opt/conda"
   r-oompabase                        3.2.10          r44hc72bb7e_0                 conda-forge
   r-openssl                          2.3.3           r44he8289e2_0                 conda-forge
   r-paletteer                        1.6.0           r44hc72bb7e_1                 conda-forge
-  r-palr                             0.4.0           r44hc72bb7e_1                 conda-forge
+  r-palr                             0.4.0           r44hc72bb7e_2                 conda-forge
   r-pals                             1.10            r44hc72bb7e_0                 conda-forge
   r-paralleldist                     0.2.6           r44hb79369c_3                 conda-forge
   r-parallelly                       1.45.1          r44h54b55ab_0                 conda-forge

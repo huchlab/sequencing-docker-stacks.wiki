@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-09-14T00:09:14Z
+- Build timestamp: 2025-09-15T04:09:28Z
 - Docker image: `quay.io/huchlab/rnaseq-notebook:5248781001a9`
 - Docker image size: 10.7GB
 - Git commit SHA: [5248781001a9d3f3db56f0329a36e1fa35f874fb](https://github.com/huchlab/sequencing-docker-stacks/commit/5248781001a9d3f3db56f0329a36e1fa35f874fb)
@@ -585,7 +585,7 @@ List of packages in environment: "/opt/conda"
   r-catools                          1.18.3          r44h3697838_1            conda-forge
   r-cellranger                       1.1.0           r44hc72bb7e_1007         conda-forge
   r-checkmate                        2.3.3           r44h54b55ab_1            conda-forge
-  r-circlize                         0.4.16          r44hc72bb7e_1            conda-forge
+  r-circlize                         0.4.16          r44hc72bb7e_2            conda-forge
   r-class                            7.3_23          r44h2b5f3a1_0            conda-forge
   r-cli                              3.6.5           r44h93ab643_0            conda-forge
   r-clipr                            0.8.0           r44hc72bb7e_3            conda-forge
@@ -631,7 +631,7 @@ List of packages in environment: "/opt/conda"
   r-ellipsis                         0.3.2           r44hb1dbf0f_3            conda-forge
   r-emdbook                          1.3.14          r44hc72bb7e_0            conda-forge
   r-envstats                         3.1.0           r44h785f33e_0            conda-forge
-  r-etrunct                          0.1             r44hc72bb7e_1006         conda-forge
+  r-etrunct                          0.1             r44hc72bb7e_1007         conda-forge
   r-evaluate                         1.0.5           r44hc72bb7e_0            conda-forge
   r-fancova                          0.6_1           r44hc72bb7e_2            conda-forge
   r-fansi                            1.0.6           r44hb1dbf0f_1            conda-forge
@@ -663,7 +663,7 @@ List of packages in environment: "/opt/conda"
   r-ggally                           2.4.0           r44hc72bb7e_1            conda-forge
   r-ggforce                          0.5.0           r44h3697838_1            conda-forge
   r-ggfun                            0.2.0           r44hc72bb7e_0            conda-forge
-  r-ggnewscale                       0.5.2           r44hc72bb7e_0            conda-forge
+  r-ggnewscale                       0.5.2           r44hc72bb7e_1            conda-forge
   r-ggplot2                          3.5.2           r44hc72bb7e_0            conda-forge
   r-ggplotify                        0.1.2           r44hc72bb7e_1            conda-forge
   r-ggpubr                           0.6.1           r44hc72bb7e_1            conda-forge
@@ -692,7 +692,7 @@ List of packages in environment: "/opt/conda"
   r-gtable                           0.3.6           r44hc72bb7e_0            conda-forge
   r-gtools                           3.9.5           r44h54b55ab_2            conda-forge
   r-hardhat                          1.4.2           r44hc72bb7e_0            conda-forge
-  r-harrypotter                      2.1.1           r44hc72bb7e_4            conda-forge
+  r-harrypotter                      2.1.1           r44hc72bb7e_5            conda-forge
   r-haven                            2.5.5           r44h6d565e7_0            conda-forge
   r-hexbin                           1.28.5          r44hb67ce94_0            conda-forge
   r-highr                            0.11            r44hc72bb7e_1            conda-forge
@@ -754,7 +754,7 @@ List of packages in environment: "/opt/conda"
   r-mime                             0.13            r44h2b5f3a1_0            conda-forge
   r-miniui                           0.1.2           r44hc72bb7e_0            conda-forge
   r-minqa                            1.2.8           r44ha36cffa_2            conda-forge
-  r-mixsqp                           0.3_54          r44hb79369c_3            conda-forge
+  r-mixsqp                           0.3_54          r44h3704496_4            conda-forge
   r-modeldata                        1.5.1           r44hc72bb7e_0            conda-forge
   r-modelenv                         0.2.0           r44hc72bb7e_0            conda-forge
   r-modelmetrics                     1.2.2.2         r44h0d4f4ea_4            conda-forge
@@ -770,7 +770,7 @@ List of packages in environment: "/opt/conda"
   r-oompabase                        3.2.10          r44hc72bb7e_0            conda-forge
   r-openssl                          2.3.3           r44he8289e2_0            conda-forge
   r-paletteer                        1.6.0           r44hc72bb7e_1            conda-forge
-  r-palr                             0.4.0           r44hc72bb7e_1            conda-forge
+  r-palr                             0.4.0           r44hc72bb7e_2            conda-forge
   r-pals                             1.10            r44hc72bb7e_0            conda-forge
   r-paralleldist                     0.2.6           r44hb79369c_3            conda-forge
   r-parallelly                       1.45.1          r44h54b55ab_0            conda-forge
