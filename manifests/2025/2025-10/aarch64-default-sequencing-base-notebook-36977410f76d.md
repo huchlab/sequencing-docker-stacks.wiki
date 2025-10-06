@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-10-03T22:31:38Z
+- Build timestamp: 2025-10-06T03:40:29Z
 - Docker image: `quay.io/huchlab/sequencing-base-notebook:36977410f76d`
 - Docker image size: 7.56GB
 - Git commit SHA: [36977410f76d90933c9c1367528f675ed070187a](https://github.com/huchlab/sequencing-docker-stacks/commit/36977410f76d90933c9c1367528f675ed070187a)
@@ -601,7 +601,7 @@ List of packages in environment: "/opt/conda"
   r-haven                            2.5.5           r44hb62f08c_1            conda-forge
   r-hexbin                           1.28.5          r44h6df9e4a_1            conda-forge
   r-highr                            0.11            r44hc72bb7e_2            conda-forge
-  r-hmisc                            5.2_3           r44h6df9e4a_2            conda-forge
+  r-hmisc                            5.2_4           r44h6df9e4a_0            conda-forge
   r-hms                              1.1.3           r44hc72bb7e_3            conda-forge
   r-htmltable                        2.4.3           r44hc72bb7e_1            conda-forge
   r-htmltools                        0.5.8.1         r44h08b74da_2            conda-forge
@@ -872,7 +872,7 @@ List of packages in environment: "/opt/conda"
   unixodbc                           2.3.12          h7b6a552_0               conda-forge
   uri-template                       1.3.0           pyhd8ed1ab_1             conda-forge
   urllib3                            2.5.0           pyhd8ed1ab_0             conda-forge
-  uv                                 0.8.22          h0157bdf_0               conda-forge
+  uv                                 0.8.23          h0157bdf_0               conda-forge
   wcwidth                            0.2.14          pyhd8ed1ab_0             conda-forge
   webcolors                          24.11.1         pyhd8ed1ab_0             conda-forge
   webencodings                       0.5.1           pyhd8ed1ab_3             conda-forge
@@ -1537,7 +1537,7 @@ hardhat              "hardhat"              "1.4.2"
 haven                "haven"                "2.5.5"
 hexbin               "hexbin"               "1.28.5"
 highr                "highr"                "0.11"
-Hmisc                "Hmisc"                "5.2-3"
+Hmisc                "Hmisc"                "5.2-4"
 hms                  "hms"                  "1.1.3"
 htmlTable            "htmlTable"            "2.4.3"
 htmltools            "htmltools"            "0.5.8.1"

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-10-03T22:59:29Z
+- Build timestamp: 2025-10-06T04:10:23Z
 - Docker image: `quay.io/huchlab/multiomics-notebook:36977410f76d`
 - Docker image size: 9.43GB
 - Git commit SHA: [36977410f76d90933c9c1367528f675ed070187a](https://github.com/huchlab/sequencing-docker-stacks/commit/36977410f76d90933c9c1367528f675ed070187a)
@@ -448,10 +448,10 @@ List of packages in environment: "/opt/conda"
   libparquet                         21.0.0          h27879a0_6_cpu                conda-forge
   libpng                             1.6.50          h1abf092_1                    conda-forge
   libprotobuf                        6.31.1          h8bb3b26_1                    conda-forge
-  libptscotch                        7.0.8           int32_h222b401_2              conda-forge
+  libptscotch                        7.0.10          int32_h222b401_0              conda-forge
   libre2-11                          2025.08.12      h6983b43_1                    conda-forge
   libsanitizer                       15.1.0          hfec4e15_5                    conda-forge
-  libscotch                          7.0.8           int32_hf363826_2              conda-forge
+  libscotch                          7.0.10          int32_hc66a022_0              conda-forge
   libsodium                          1.0.20          h68df207_0                    conda-forge
   libsolv                            0.7.35          hdda61c4_0                    conda-forge
   libspqr                            4.3.4           he5f3b44_7100102              conda-forge
@@ -491,7 +491,7 @@ List of packages in environment: "/opt/conda"
   markdown                           3.9             pyhd8ed1ab_0                  conda-forge
   markdown-it-py                     4.0.0           pyhd8ed1ab_0                  conda-forge
   markupsafe                         3.0.3           py313hfa222a2_0               conda-forge
-  marsilea                           0.5.5           pyhd8ed1ab_0                  conda-forge
+  marsilea                           0.5.6           pyhd8ed1ab_0                  conda-forge
   matplotlib-base                    3.10.6          py313h5dbd8ee_1               conda-forge
   matplotlib-inline                  0.1.7           pyhd8ed1ab_1                  conda-forge
   mdurl                              0.1.2           pyhd8ed1ab_1                  conda-forge
@@ -512,8 +512,8 @@ List of packages in environment: "/opt/conda"
   msgpack-python                     1.1.1           py313he6111f0_1               conda-forge
   mudata                             0.3.2           pyhd8ed1ab_0                  conda-forge
   multidict                          6.6.3           py313h857f82b_0               conda-forge
-  mumps-include                      5.8.1           hc006d18_3                    conda-forge
-  mumps-mpi                          5.8.1           h9f49cca_3                    conda-forge
+  mumps-include                      5.8.1           hc006d18_4                    conda-forge
+  mumps-mpi                          5.8.1           h30d32fa_4                    conda-forge
   munkres                            1.1.4           pyhd8ed1ab_1                  conda-forge
   muon                               0.1.6           pyhd8ed1ab_0                  conda-forge
   narwhals                           2.6.0           pyhcf101f3_0                  conda-forge
@@ -558,7 +558,7 @@ List of packages in environment: "/opt/conda"
   partd                              1.4.2           pyhd8ed1ab_0                  conda-forge
   patsy                              1.0.1           pyhd8ed1ab_1                  conda-forge
   pcre2                              10.45           hf4ec17f_0                    conda-forge
-  petsc                              3.24.0          real_hafacf2e_1               conda-forge
+  petsc                              3.24.0          real_hd5abd98_2               conda-forge
   petsc4py                           3.24.0          np2py310h774a33a_0            conda-forge
   pexpect                            4.9.0           pyhd8ed1ab_1                  conda-forge
   pickleshare                        0.7.5           pyhd8ed1ab_1004               conda-forge
@@ -755,7 +755,7 @@ List of packages in environment: "/opt/conda"
   r-here                             1.0.2           r44hc72bb7e_0                 conda-forge
   r-hexbin                           1.28.5          r44h6df9e4a_1                 conda-forge
   r-highr                            0.11            r44hc72bb7e_2                 conda-forge
-  r-hmisc                            5.2_3           r44h6df9e4a_2                 conda-forge
+  r-hmisc                            5.2_4           r44h6df9e4a_0                 conda-forge
   r-hms                              1.1.3           r44hc72bb7e_3                 conda-forge
   r-htmltable                        2.4.3           r44hc72bb7e_1                 conda-forge
   r-htmltools                        0.5.8.1         r44h08b74da_2                 conda-forge
@@ -1094,7 +1094,7 @@ List of packages in environment: "/opt/conda"
   unixodbc                           2.3.12          h7b6a552_0                    conda-forge
   uri-template                       1.3.0           pyhd8ed1ab_1                  conda-forge
   urllib3                            2.5.0           pyhd8ed1ab_0                  conda-forge
-  uv                                 0.8.22          h0157bdf_0                    conda-forge
+  uv                                 0.8.23          h0157bdf_0                    conda-forge
   wcwidth                            0.2.14          pyhd8ed1ab_0                  conda-forge
   webcolors                          24.11.1         pyhd8ed1ab_0                  conda-forge
   webencodings                       0.5.1           pyhd8ed1ab_3                  conda-forge
@@ -1102,7 +1102,7 @@ List of packages in environment: "/opt/conda"
   werkzeug                           3.1.3           pyhd8ed1ab_1                  conda-forge
   widgetsnbextension                 4.0.14          pyhd8ed1ab_0                  conda-forge
   wrapt                              1.17.3          py313h6194ac5_1               conda-forge
-  xarray                             2025.9.0        pyhd8ed1ab_0                  conda-forge
+  xarray                             2025.9.1        pyhd8ed1ab_0                  conda-forge
   xgboost                            3.0.5           cpu_pyhb39878e_1              conda-forge
   xlrd                               2.0.2           pyhd8ed1ab_0                  conda-forge
   xmltodict                          1.0.2           pyhcf101f3_0                  conda-forge
@@ -1805,7 +1805,7 @@ HDF5Array            "HDF5Array"            "1.34.0"
 here                 "here"                 "1.0.2"
 hexbin               "hexbin"               "1.28.5"
 highr                "highr"                "0.11"
-Hmisc                "Hmisc"                "5.2-3"
+Hmisc                "Hmisc"                "5.2-4"
 hms                  "hms"                  "1.1.3"
 HSMMSingleCell       "HSMMSingleCell"       "1.26.0"
 htmlTable            "htmlTable"            "2.4.3"
