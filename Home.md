@@ -30,7 +30,7 @@ In the tables below, each line represents:
 
 | Month                  |   Builds |   Images | Commits                                                                                                    |
 |------------------------|----------|----------|------------------------------------------------------------------------------------------------------------|
-| [`2025-10`](./2025-10) |        0 |       50 | [12](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2025-10-01&until=2025-10-31)  |
+| [`2025-10`](./2025-10) |        0 |       60 | [14](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2025-10-01&until=2025-10-31)  |
 | [`2025-09`](./2025-09) |        0 |      110 | [29](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2025-09-01&until=2025-09-30)  |
 | [`2025-08`](./2025-08) |        0 |       70 | [46](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2025-08-01&until=2025-08-31)  |
 | [`2025-07`](./2025-07) |        0 |       50 | [6](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2025-07-01&until=2025-07-31)   |
@@ -39,4 +39,4 @@ In the tables below, each line represents:
 | [`2025-04`](./2025-04) |        0 |      110 | [35](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2025-04-01&until=2025-04-30)  |
 | [`2025-03`](./2025-03) |        0 |      158 | [60](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2025-03-01&until=2025-03-31)  |
 | [`2025-02`](./2025-02) |        0 |       32 | [70](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2025-02-01&until=2025-02-28)  |
-| **Total**              |        0 |      740 | [316](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31) |
+| **Total**              |        0 |      750 | [318](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31) |
