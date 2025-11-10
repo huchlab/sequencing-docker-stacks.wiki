@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-07T10:57:18Z
+- Build timestamp: 2025-11-10T04:26:08Z
 - Docker image: `quay.io/huchlab/multiomics-notebook:97e35ee600e5`
 - Docker image size: 9.32GB
 - Git commit SHA: [97e35ee600e59bd83614e263ec53318a554d773b](https://github.com/huchlab/sequencing-docker-stacks/commit/97e35ee600e59bd83614e263ec53318a554d773b)
@@ -29,7 +29,7 @@ Python 3.13.9
     conda-build version : not installed
          python version : 3.13.9.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=icelake
                           __conda=25.9.1=0
                           __glibc=2.39=0
                           __linux=6.11.0=0
@@ -70,7 +70,7 @@ Python 3.13.9
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
                           https://conda.anaconda.org/bioconda/linux-64
@@ -258,7 +258,7 @@ List of packages in environment: "/opt/conda"
   dcor                               0.6           pyhd8ed1ab_1                  conda-forge
   debugpy                            1.8.17        py313h5d5ffb9_0               conda-forge
   decorator                          5.2.1         pyhd8ed1ab_0                  conda-forge
-  decoupler-py                       2.1.1         pyhd8ed1ab_0                  conda-forge
+  decoupler-py                       2.1.2         pyhd8ed1ab_0                  conda-forge
   defusedxml                         0.7.1         pyhd8ed1ab_0                  conda-forge
   dill                               0.4.0         pyhd8ed1ab_0                  conda-forge
   distributed                        2025.10.0     pyhcf101f3_0                  conda-forge
@@ -458,11 +458,11 @@ List of packages in environment: "/opt/conda"
   libstdcxx-devel_linux-64           15.2.0        h73f6952_107                  conda-forge
   libstdcxx-ng                       15.2.0        h4852527_7                    conda-forge
   libsuitesparseconfig               7.10.1        h92d6892_7100102              conda-forge
-  libsystemd0                        258.1         h07e904d_1                    conda-forge
+  libsystemd0                        258.2         h07e904d_0                    conda-forge
   libthrift                          0.22.0        h454ac66_1                    conda-forge
   libtiff                            4.7.1         h9d88235_1                    conda-forge
   libtorch                           2.8.0         cpu_generic_hdbffc5c_2        conda-forge
-  libudev1                           258.1         h07e904d_1                    conda-forge
+  libudev1                           258.2         h07e904d_0                    conda-forge
   libumfpack                         6.3.5         heb53515_7100102              conda-forge
   libutf8proc                        2.11.0        hb04c3b8_0                    conda-forge
   libuuid                            2.41.2        he9a06e4_0                    conda-forge
@@ -505,7 +505,7 @@ List of packages in environment: "/opt/conda"
   mpc                                1.3.1         h24ddda3_1                    conda-forge
   mpfr                               4.2.1         h90cbb55_3                    conda-forge
   mpi                                1.0.1         openmpi                       conda-forge
-  mpi4py                             4.1.1         py313h276263e_100             conda-forge
+  mpi4py                             4.1.1         py313h276263e_101             conda-forge
   mpmath                             1.3.0         pyhd8ed1ab_1                  conda-forge
   msgpack-python                     1.1.2         py313h7037e92_0               conda-forge
   mudata                             0.3.2         pyhd8ed1ab_0                  conda-forge
@@ -808,7 +808,7 @@ List of packages in environment: "/opt/conda"
   r-matrixstats                      1.5.0         r44h54b55ab_1                 conda-forge
   r-mclust                           6.1.2         r44h11cdb10_0                 conda-forge
   r-memoise                          2.0.1         r44hc72bb7e_4                 conda-forge
-  r-mgcv                             1.9_3         r44h0e4624f_1                 conda-forge
+  r-mgcv                             1.9_4         r44h0e4624f_0                 conda-forge
   r-microbenchmark                   1.5.0         r44h54b55ab_1                 conda-forge
   r-mime                             0.13          r44h54b55ab_1                 conda-forge
   r-miniui                           0.1.2         r44hc72bb7e_1                 conda-forge
@@ -877,7 +877,7 @@ List of packages in environment: "/opt/conda"
   r-randomforest                     4.7_1.2       r44heaba542_1                 conda-forge
   r-rann                             2.6.2         r44h3697838_2                 conda-forge
   r-rappdirs                         0.3.3         r44h54b55ab_4                 conda-forge
-  r-rbibutils                        2.3           r44h54b55ab_1                 conda-forge
+  r-rbibutils                        2.4           r44h54b55ab_0                 conda-forge
   r-rcmdcheck                        1.4.0         r44h785f33e_4                 conda-forge
   r-rcolorbrewer                     1.1_3         r44h785f33e_4                 conda-forge
   r-rcpp                             1.1.0         r44h3697838_1                 conda-forge
@@ -997,7 +997,7 @@ List of packages in environment: "/opt/conda"
   r-workflowsets                     1.1.1         r44h785f33e_1                 conda-forge
   r-writexl                          1.5.4         r44h1c8cec4_1                 conda-forge
   r-xfun                             0.54          r44h3697838_0                 conda-forge
-  r-xml                              3.99_0.17     r44hf705907_4                 conda-forge
+  r-xml                              3.99_0.20     r44hf705907_0                 conda-forge
   r-xml2                             1.4.1         r44he78afff_0                 conda-forge
   r-xmlparsedata                     1.0.5         r44hc72bb7e_4                 conda-forge
   r-xopen                            1.0.1         r44hc72bb7e_2                 conda-forge
@@ -1046,8 +1046,8 @@ List of packages in environment: "/opt/conda"
   simpervisor                        1.0.0         pyhd8ed1ab_1                  conda-forge
   six                                1.17.0        pyhe01879c_1                  conda-forge
   sleef                              3.9.0         ha0421bc_0                    conda-forge
-  slepc                              3.24.0        real_h5d6ed6e_1               conda-forge
-  slepc4py                           3.24.0        np2py310h29f32ec_0            conda-forge
+  slepc                              3.24.1        real_h5d6ed6e_0               conda-forge
+  slepc4py                           3.24.1        np2py310h29f32ec_0            conda-forge
   smmap                              5.0.2         pyhd8ed1ab_0                  conda-forge
   snappy                             1.2.2         h03e3b7b_0                    conda-forge
   sniffio                            1.3.1         pyhd8ed1ab_1                  conda-forge
@@ -1063,8 +1063,8 @@ List of packages in environment: "/opt/conda"
   svt-av1                            3.1.2         hecca717_0                    conda-forge
   sympy                              1.14.0        pyh2585a3b_105                conda-forge
   sysroot_linux-64                   2.34          h087de78_2                    conda-forge
-  tbb                                2022.3.0      h8d10470_0                    conda-forge
-  tbb-devel                          2022.3.0      h74b38a2_0                    conda-forge
+  tbb                                2022.3.0      h8d10470_1                    conda-forge
+  tbb-devel                          2022.3.0      h74b38a2_1                    conda-forge
   tblib                              3.1.0         pyhd8ed1ab_0                  conda-forge
   tensorboard                        2.20.0        pyhe01879c_0                  conda-forge
   tensorboard-data-server            0.7.0         py313hafb0bba_3               conda-forge
@@ -1096,14 +1096,14 @@ List of packages in environment: "/opt/conda"
   unixodbc                           2.3.12        h661eb56_0                    conda-forge
   uri-template                       1.3.0         pyhd8ed1ab_1                  conda-forge
   urllib3                            2.5.0         pyhd8ed1ab_0                  conda-forge
-  uv                                 0.9.7         h30787bc_0                    conda-forge
+  uv                                 0.9.8         h76e24b7_0                    conda-forge
   wcwidth                            0.2.14        pyhd8ed1ab_0                  conda-forge
   webcolors                          25.10.0       pyhd8ed1ab_0                  conda-forge
   webencodings                       0.5.1         pyhd8ed1ab_3                  conda-forge
   websocket-client                   1.9.0         pyhd8ed1ab_0                  conda-forge
   werkzeug                           3.1.3         pyhd8ed1ab_1                  conda-forge
   widgetsnbextension                 4.0.15        pyhd8ed1ab_0                  conda-forge
-  wrapt                              2.0.1         py313h07c4f96_0               conda-forge
+  wrapt                              2.0.1         py313h07c4f96_1               conda-forge
   xarray                             2025.10.1     pyhd8ed1ab_0                  conda-forge
   xgboost                            3.1.1         cpu_pyhb39878e_0              conda-forge
   xlrd                               2.0.2         pyhd8ed1ab_0                  conda-forge
@@ -1874,7 +1874,7 @@ mclust               "mclust"               "6.1.2"
 memoise              "memoise"              "2.0.1"
 metapod              "metapod"              "1.14.0"
 methods              "methods"              "4.4.3"
-mgcv                 "mgcv"                 "1.9-3"
+mgcv                 "mgcv"                 "1.9-4"
 microbenchmark       "microbenchmark"       "1.5.0"
 miloR                "miloR"                "2.2.0"
 mime                 "mime"                 "0.13"
@@ -1952,7 +1952,7 @@ randomForest         "randomForest"         "4.7-1.2"
 RANN                 "RANN"                 "2.6.2"
 rappdirs             "rappdirs"             "0.3.3"
 RBGL                 "RBGL"                 "1.82.0"
-rbibutils            "rbibutils"            "2.3"
+rbibutils            "rbibutils"            "2.4"
 rcmdcheck            "rcmdcheck"            "1.4.0"
 RColorBrewer         "RColorBrewer"         "1.1-3"
 Rcpp                 "Rcpp"                 "1.1.0"
@@ -2013,7 +2013,7 @@ ScaledMatrix         "ScaledMatrix"         "1.14.0"
 scales               "scales"               "1.4.0"
 scater               "scater"               "1.34.1"
 scattermore          "scattermore"          "1.2"
-scCustomize          "scCustomize"          "3.2.0"
+scCustomize          "scCustomize"          "3.2.1"
 sceasy               "sceasy"               "0.0.7"
 scran                "scran"                "1.34.0"
 sctransform          "sctransform"          "0.4.2"
@@ -2105,7 +2105,7 @@ workflows            "workflows"            "1.3.0"
 workflowsets         "workflowsets"         "1.1.1"
 writexl              "writexl"              "1.5.4"
 xfun                 "xfun"                 "0.54"
-XML                  "XML"                  "3.99-0.19"
+XML                  "XML"                  "3.99-0.20"
 xml2                 "xml2"                 "1.4.1"
 xmlparsedata         "xmlparsedata"         "1.0.5"
 xopen                "xopen"                "1.0.1"
@@ -2133,9 +2133,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × AMD EPYC 7763 64-Core Processor
+  CPU: 4 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
   WORD_SIZE: 64
-  LLVM: libLLVM-18.1.7 (ORCJIT, znver3)
+  LLVM: libLLVM-18.1.7 (ORCJIT, icelake-server)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-07T10:27:57Z
+- Build timestamp: 2025-11-10T03:56:34Z
 - Docker image: `quay.io/huchlab/sequencing-base-notebook:97e35ee600e5`
 - Docker image size: 7.47GB
 - Git commit SHA: [97e35ee600e59bd83614e263ec53318a554d773b](https://github.com/huchlab/sequencing-docker-stacks/commit/97e35ee600e59bd83614e263ec53318a554d773b)
@@ -32,7 +32,7 @@ Python 3.13.9
        virtual packages : __archspec=1=neoverse_n2
                           __conda=25.9.1=0
                           __glibc=2.39=0
-                          __linux=6.11.0=0
+                          __linux=6.14.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -46,7 +46,7 @@ Python 3.13.9
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/25.9.1 requests/2.32.5 CPython/3.13.9 Linux/6.11.0-1018-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.3
+             user-agent : conda/25.9.1 requests/2.32.5 CPython/3.13.9 Linux/6.14.0-1012-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.3
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -68,7 +68,7 @@ Python 3.13.9
  populated config files : /home/jovyan/.condarc
                           /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.11.0=0
+                          __linux=6.14.0=0
                           __glibc=2.39=0
                           __archspec=1=aarch64
                channels : https://conda.anaconda.org/conda-forge/linux-aarch64
@@ -648,7 +648,7 @@ List of packages in environment: "/opt/conda"
   r-matrixmodels                     0.5_4         r44hc72bb7e_1            conda-forge
   r-matrixstats                      1.5.0         r44h0557e7b_1            conda-forge
   r-memoise                          2.0.1         r44hc72bb7e_4            conda-forge
-  r-mgcv                             1.9_3         r44h8b2cba9_1            conda-forge
+  r-mgcv                             1.9_4         r44h8b2cba9_0            conda-forge
   r-microbenchmark                   1.5.0         r44h0557e7b_1            conda-forge
   r-mime                             0.13          r44h0557e7b_1            conda-forge
   r-miniui                           0.1.2         r44hc72bb7e_1            conda-forge
@@ -708,7 +708,7 @@ List of packages in environment: "/opt/conda"
   r-ragg                             1.5.0         r44hb2002b3_1            conda-forge
   r-randomforest                     4.7_1.2       r44h6df9e4a_1            conda-forge
   r-rappdirs                         0.3.3         r44h0557e7b_4            conda-forge
-  r-rbibutils                        2.3           r44h0557e7b_1            conda-forge
+  r-rbibutils                        2.4           r44h0557e7b_0            conda-forge
   r-rcmdcheck                        1.4.0         r44h785f33e_4            conda-forge
   r-rcolorbrewer                     1.1_3         r44h785f33e_4            conda-forge
   r-rcpp                             1.1.0         r44h08b74da_1            conda-forge
@@ -797,7 +797,7 @@ List of packages in environment: "/opt/conda"
   r-workflowsets                     1.1.1         r44h785f33e_1            conda-forge
   r-writexl                          1.5.4         r44hf793dc1_1            conda-forge
   r-xfun                             0.54          r44h08b74da_0            conda-forge
-  r-xml                              3.99_0.17     r44hab39d28_4            conda-forge
+  r-xml                              3.99_0.20     r44hab39d28_0            conda-forge
   r-xml2                             1.4.1         r44h15e677e_0            conda-forge
   r-xmlparsedata                     1.0.5         r44hc72bb7e_4            conda-forge
   r-xopen                            1.0.1         r44hc72bb7e_2            conda-forge
@@ -848,8 +848,8 @@ List of packages in environment: "/opt/conda"
   svt-av1                            3.1.2         hfae3067_0               conda-forge
   sympy                              1.14.0        pyh2585a3b_105           conda-forge
   sysroot_linux-aarch64              2.34          h96c1060_2               conda-forge
-  tbb                                2022.3.0      h0eac15c_0               conda-forge
-  tbb-devel                          2022.3.0      h828ce58_0               conda-forge
+  tbb                                2022.3.0      h0eac15c_1               conda-forge
+  tbb-devel                          2022.3.0      h828ce58_1               conda-forge
   tblib                              3.1.0         pyhd8ed1ab_0             conda-forge
   terminado                          0.18.1        pyh0d859eb_0             conda-forge
   threadpoolctl                      3.6.0         pyhecae5ae_0             conda-forge
@@ -874,7 +874,7 @@ List of packages in environment: "/opt/conda"
   unixodbc                           2.3.12        h7b6a552_0               conda-forge
   uri-template                       1.3.0         pyhd8ed1ab_1             conda-forge
   urllib3                            2.5.0         pyhd8ed1ab_0             conda-forge
-  uv                                 0.9.7         h0157bdf_0               conda-forge
+  uv                                 0.9.8         haeed4ea_0               conda-forge
   wcwidth                            0.2.14        pyhd8ed1ab_0             conda-forge
   webcolors                          25.10.0       pyhd8ed1ab_0             conda-forge
   webencodings                       0.5.1         pyhd8ed1ab_3             conda-forge
@@ -1590,7 +1590,7 @@ MatrixModels         "MatrixModels"         "0.5-4"
 matrixStats          "matrixStats"          "1.5.0"
 memoise              "memoise"              "2.0.1"
 methods              "methods"              "4.4.3"
-mgcv                 "mgcv"                 "1.9-3"
+mgcv                 "mgcv"                 "1.9-4"
 microbenchmark       "microbenchmark"       "1.5.0"
 mime                 "mime"                 "0.13"
 miniUI               "miniUI"               "0.1.2"
@@ -1652,7 +1652,7 @@ R6                   "R6"                   "2.6.1"
 ragg                 "ragg"                 "1.5.0"
 randomForest         "randomForest"         "4.7-1.2"
 rappdirs             "rappdirs"             "0.3.3"
-rbibutils            "rbibutils"            "2.3"
+rbibutils            "rbibutils"            "2.4"
 rcmdcheck            "rcmdcheck"            "1.4.0"
 RColorBrewer         "RColorBrewer"         "1.1-3"
 Rcpp                 "Rcpp"                 "1.1.0"
@@ -1761,7 +1761,7 @@ workflows            "workflows"            "1.3.0"
 workflowsets         "workflowsets"         "1.1.1"
 writexl              "writexl"              "1.5.4"
 xfun                 "xfun"                 "0.54"
-XML                  "XML"                  "3.99-0.17"
+XML                  "XML"                  "3.99-0.20"
 xml2                 "xml2"                 "1.4.1"
 xmlparsedata         "xmlparsedata"         "1.0.5"
 xopen                "xopen"                "1.0.1"
