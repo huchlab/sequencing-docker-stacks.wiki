@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-05T23:06:16Z
+- Build timestamp: 2025-12-08T04:15:51Z
 - Docker image: `quay.io/huchlab/singlecell-notebook:f8a3028bb3a7`
 - Docker image size: 9.65GB
 - Git commit SHA: [f8a3028bb3a72957acc0c32f84fef49033dd4cda](https://github.com/huchlab/sequencing-docker-stacks/commit/f8a3028bb3a72957acc0c32f84fef49033dd4cda)
@@ -213,7 +213,7 @@ List of packages in environment: "/opt/conda"
   bioconductor-zellkonverter         1.16.0        r44hdfd78af_0                 bioconda
   bioconductor-zlibbioc              1.52.0        r44h3df3fcb_2                 bioconda
   biopython                          1.86          py313h07c4f96_0               conda-forge
-  black                              25.11.0       pypi_0                        pypi
+  black                              26.1a1        pypi_0                        pypi
   blas                               2.303         openblas                      conda-forge
   blas-devel                         3.11.0        3_h1ea3ea9_openblas           conda-forge
   bleach                             6.3.0         pyhcf101f3_0                  conda-forge
@@ -443,7 +443,7 @@ List of packages in environment: "/opt/conda"
   libgoogle-cloud                    2.39.0        hdb79228_0                    conda-forge
   libgoogle-cloud-storage            2.39.0        hdbdcf42_0                    conda-forge
   libgrpc                            1.73.1        h3288cfb_1                    conda-forge
-  libhwloc                           2.12.1        default_h7f8ec31_1002         conda-forge
+  libhwloc                           2.12.1        default_hafda6a7_1003         conda-forge
   libhwy                             1.3.0         h4c17acf_1                    conda-forge
   libiconv                           1.18          h3b78370_2                    conda-forge
   libjpeg-turbo                      3.1.2         hb03c661_0                    conda-forge
@@ -1132,7 +1132,7 @@ List of packages in environment: "/opt/conda"
   unixodbc                           2.3.14        h69e2008_0                    conda-forge
   uri-template                       1.3.0         pyhd8ed1ab_1                  conda-forge
   urllib3                            2.5.0         pyhd8ed1ab_0                  conda-forge
-  uv                                 0.9.15        h76e24b7_0                    conda-forge
+  uv                                 0.9.16        h76e24b7_0                    conda-forge
   uvicorn                            0.38.0        pypi_0                        pypi
   vitessce                           3.7.9         pypi_0                        pypi
   wcwidth                            0.2.14        pyhd8ed1ab_0                  conda-forge
@@ -1142,7 +1142,7 @@ List of packages in environment: "/opt/conda"
   werkzeug                           3.1.4         pyhcf101f3_0                  conda-forge
   widgetsnbextension                 4.0.15        pyhd8ed1ab_0                  conda-forge
   wrapt                              2.0.1         py313h07c4f96_1               conda-forge
-  xarray                             2025.11.0     pyhcf101f3_0                  conda-forge
+  xarray                             2025.12.0     pyhcf101f3_0                  conda-forge
   xgboost                            3.1.2         cpu_pyhb39878e_1              conda-forge
   xlrd                               2.0.2         pyhd8ed1ab_0                  conda-forge
   xmltodict                          1.0.2         pyhcf101f3_0                  conda-forge
@@ -1934,7 +1934,7 @@ numDeriv             "numDeriv"             "2016.8-1.1"
 nycflights13         "nycflights13"         "1.0.2"
 openssl              "openssl"              "2.3.4"
 openxlsx             "openxlsx"             "4.2.8.1"
-openxlsx2            "openxlsx2"            "1.21"
+openxlsx2            "openxlsx2"            "1.22"
 otel                 "otel"                 "0.2.0"
 paletteer            "paletteer"            "1.6.0"
 parallel             "parallel"             "4.4.3"

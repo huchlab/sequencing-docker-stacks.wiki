@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-05T23:27:25Z
+- Build timestamp: 2025-12-08T04:29:14Z
 - Docker image: `quay.io/huchlab/spatial-notebook:f8a3028bb3a7`
 - Docker image size: 10.8GB
 - Git commit SHA: [f8a3028bb3a72957acc0c32f84fef49033dd4cda](https://github.com/huchlab/sequencing-docker-stacks/commit/f8a3028bb3a72957acc0c32f84fef49033dd4cda)
@@ -222,7 +222,7 @@ List of packages in environment: "/opt/conda"
   bioconductor-zellkonverter         1.16.0        r44hdfd78af_0                 bioconda
   bioconductor-zlibbioc              1.52.0        r44h59b44dc_2                 bioconda
   biopython                          1.86          py313h6194ac5_0               conda-forge
-  black                              25.11.0       pypi_0                        pypi
+  black                              26.1a1        pypi_0                        pypi
   blas                               2.303         openblas                      conda-forge
   blas-devel                         3.11.0        3_h9678261_openblas           conda-forge
   bleach                             6.3.0         pyhcf101f3_0                  conda-forge
@@ -489,7 +489,7 @@ List of packages in environment: "/opt/conda"
   libgoogle-cloud                    2.39.0        h857b6ca_0                    conda-forge
   libgoogle-cloud-storage            2.39.0        h66d5b86_0                    conda-forge
   libgrpc                            1.73.1        h002f8c2_1                    conda-forge
-  libhwloc                           2.12.1        default_h7949937_1002         conda-forge
+  libhwloc                           2.12.1        default_ha470c98_1003         conda-forge
   libhwy                             1.3.0         h81d0cf9_1                    conda-forge
   libiconv                           1.18          h90929bb_2                    conda-forge
   libjpeg-turbo                      3.1.2         he30d5cf_0                    conda-forge
@@ -586,7 +586,7 @@ List of packages in environment: "/opt/conda"
   mpg123                             1.32.9        h65af167_0                    conda-forge
   mpi                                1.0.1         mpich                         conda-forge
   mpi4py                             4.1.1         py313h7791370_102             conda-forge
-  mpich                              4.3.2         hea36144_100                  conda-forge
+  mpich                              4.3.2         hea36144_101                  conda-forge
   mpmath                             1.3.0         pyhd8ed1ab_1                  conda-forge
   msgpack-python                     1.1.2         py313he6111f0_1               conda-forge
   mudata                             0.3.2         pyhd8ed1ab_0                  conda-forge
@@ -1173,7 +1173,7 @@ List of packages in environment: "/opt/conda"
   shellingham                        1.5.4         pypi_0                        pypi
   simdjson                           4.2.2         hfefdfc9_0                    conda-forge
   simpervisor                        1.0.0         pyhd8ed1ab_1                  conda-forge
-  sip                                6.14.0        py313had7344c_1               conda-forge
+  sip                                6.15.0        py313had7344c_0               conda-forge
   six                                1.17.0        pyhe01879c_1                  conda-forge
   sleef                              3.9.0         h5bb93e2_0                    conda-forge
   slepc                              3.24.1        real_h28bc750_0               conda-forge
@@ -1240,13 +1240,13 @@ List of packages in environment: "/opt/conda"
   typing_utils                       0.1.0         pyhd8ed1ab_1                  conda-forge
   tzdata                             2025b         h78e105d_0                    conda-forge
   tzlocal                            5.3.1         pyh8f84b5b_0                  conda-forge
-  ucx                                1.19.0        ha79f86a_5                    conda-forge
+  ucx                                1.19.1        ha79f86a_0                    conda-forge
   ujson                              5.11.0        pypi_0                        pypi
   umap-learn                         0.5.9.post2   py313hd81a959_0               conda-forge
   unixodbc                           2.3.14        h1344786_0                    conda-forge
   uri-template                       1.3.0         pyhd8ed1ab_1                  conda-forge
   urllib3                            2.5.0         pyhd8ed1ab_0                  conda-forge
-  uv                                 0.9.15        haeed4ea_0                    conda-forge
+  uv                                 0.9.16        haeed4ea_0                    conda-forge
   uvicorn                            0.38.0        pypi_0                        pypi
   validators                         0.35.0        pypi_0                        pypi
   vispy                              0.15.2        pypi_0                        pypi
@@ -1258,7 +1258,7 @@ List of packages in environment: "/opt/conda"
   werkzeug                           3.1.4         pyhcf101f3_0                  conda-forge
   widgetsnbextension                 4.0.15        pyhd8ed1ab_0                  conda-forge
   wrapt                              2.0.1         py313h6194ac5_1               conda-forge
-  xarray                             2025.11.0     pyhcf101f3_0                  conda-forge
+  xarray                             2025.12.0     pyhcf101f3_0                  conda-forge
   xarray-dataclass                   3.0.0         pyhd8ed1ab_1                  conda-forge
   xarray-datatree                    0.0.14        pypi_0                        pypi
   xarray-schema                      0.0.3         pypi_0                        pypi
@@ -2062,7 +2062,7 @@ numDeriv             "numDeriv"             "2016.8-1.1"
 nycflights13         "nycflights13"         "1.0.2"
 openssl              "openssl"              "2.3.4"
 openxlsx             "openxlsx"             "4.2.8.1"
-openxlsx2            "openxlsx2"            "1.21"
+openxlsx2            "openxlsx2"            "1.22"
 otel                 "otel"                 "0.2.0"
 paletteer            "paletteer"            "1.6.0"
 parallel             "parallel"             "4.4.3"

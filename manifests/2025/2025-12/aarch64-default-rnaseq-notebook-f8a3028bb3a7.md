@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-05T23:06:05Z
+- Build timestamp: 2025-12-08T04:14:38Z
 - Docker image: `quay.io/huchlab/rnaseq-notebook:f8a3028bb3a7`
 - Docker image size: 11.3GB
 - Git commit SHA: [f8a3028bb3a72957acc0c32f84fef49033dd4cda](https://github.com/huchlab/sequencing-docker-stacks/commit/f8a3028bb3a72957acc0c32f84fef49033dd4cda)
@@ -305,7 +305,7 @@ List of packages in environment: "/opt/conda"
   gmp                                6.3.0         h0a1ffab_2               conda-forge
   gmpy2                              2.2.1         py313h4ba42fe_2          conda-forge
   graphite2                          1.3.14        hfae3067_2               conda-forge
-  graphviz                           14.0.5        h45e821f_0               conda-forge
+  graphviz                           14.1.0        h45e821f_0               conda-forge
   greenlet                           3.2.4         py313he352c24_1          conda-forge
   gseapy                             1.1.11        pypi_0                   pypi
   gsl                                2.7           h294027d_0               conda-forge
@@ -422,7 +422,7 @@ List of packages in environment: "/opt/conda"
   libgoogle-cloud-storage            2.39.0        h66d5b86_0               conda-forge
   libgrpc                            1.73.1        h002f8c2_1               conda-forge
   libheif                            1.19.7        gpl_hf91bf23_100         conda-forge
-  libhwloc                           2.12.1        default_h7949937_1002    conda-forge
+  libhwloc                           2.12.1        default_ha470c98_1003    conda-forge
   libhwy                             1.3.0         h81d0cf9_1               conda-forge
   libiconv                           1.18          h90929bb_2               conda-forge
   libjpeg-turbo                      3.1.2         he30d5cf_0               conda-forge
@@ -1001,7 +1001,7 @@ List of packages in environment: "/opt/conda"
   unixodbc                           2.3.14        h1344786_0               conda-forge
   uri-template                       1.3.0         pyhd8ed1ab_1             conda-forge
   urllib3                            2.5.0         pyhd8ed1ab_0             conda-forge
-  uv                                 0.9.15        haeed4ea_0               conda-forge
+  uv                                 0.9.16        haeed4ea_0               conda-forge
   wayland                            1.24.0        h4f8a99f_1               conda-forge
   wcwidth                            0.2.14        pyhd8ed1ab_0             conda-forge
   webcolors                          25.10.0       pyhd8ed1ab_0             conda-forge
@@ -1805,7 +1805,7 @@ numDeriv             "numDeriv"             "2016.8-1.1"
 nycflights13         "nycflights13"         "1.0.2"
 openssl              "openssl"              "2.3.4"
 openxlsx             "openxlsx"             "4.2.8.1"
-openxlsx2            "openxlsx2"            "1.21"
+openxlsx2            "openxlsx2"            "1.22"
 org.Hs.eg.db         "org.Hs.eg.db"         "3.20.0"
 org.Mm.eg.db         "org.Mm.eg.db"         "3.20.0"
 otel                 "otel"                 "0.2.0"
