@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-14T14:34:21Z
+- Build timestamp: 2025-12-15T04:44:11Z
 - Docker image: `quay.io/huchlab/multiomics-notebook:5f375d5a04c9`
 - Docker image size: 10GB
 - Git commit SHA: [5f375d5a04c9728362a5c6305972ab9034e8d8a1](https://github.com/huchlab/sequencing-docker-stacks/commit/5f375d5a04c9728362a5c6305972ab9034e8d8a1)
@@ -29,7 +29,7 @@ Python 3.13.11
     conda-build version : not installed
          python version : 3.13.11.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=icelake
+       virtual packages : __archspec=1=zen2
                           __conda=25.11.0=0
                           __cuda=0=0
                           __glibc=2.39=0
@@ -71,7 +71,7 @@ Python 3.13.11
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
                           https://conda.anaconda.org/bioconda/linux-64
@@ -595,7 +595,7 @@ List of packages in environment: "/opt/conda"
   pip                                25.3          pyh145f28c_0                  conda-forge
   pixman                             0.46.4        h54a6638_1                    conda-forge
   platformdirs                       4.5.1         pyhcf101f3_0                  conda-forge
-  plotnine                           0.15.1        pyhd8ed1ab_0                  conda-forge
+  plotnine                           0.15.2        pyhd8ed1ab_0                  conda-forge
   pluggy                             1.6.0         pyhf9edf01_1                  conda-forge
   pooch                              1.8.2         pyhd8ed1ab_3                  conda-forge
   progressbar2                       4.5.0         pyhd8ed1ab_1                  conda-forge
@@ -2175,9 +2175,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+  CPU: 4 × AMD EPYC 7763 64-Core Processor
   WORD_SIZE: 64
-  LLVM: libLLVM-18.1.7 (ORCJIT, icelake-server)
+  LLVM: libLLVM-18.1.7 (ORCJIT, znver3)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:

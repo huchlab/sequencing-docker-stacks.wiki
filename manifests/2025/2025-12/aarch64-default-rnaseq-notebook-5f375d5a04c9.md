@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-14T14:15:37Z
+- Build timestamp: 2025-12-15T04:23:48Z
 - Docker image: `quay.io/huchlab/rnaseq-notebook:5f375d5a04c9`
 - Docker image size: 11.3GB
 - Git commit SHA: [5f375d5a04c9728362a5c6305972ab9034e8d8a1](https://github.com/huchlab/sequencing-docker-stacks/commit/5f375d5a04c9728362a5c6305972ab9034e8d8a1)
@@ -529,7 +529,7 @@ List of packages in environment: "/opt/conda"
   pixman                             0.46.4        h7ac5ae9_1               conda-forge
   pkg-config                         0.29.2        hce167ba_1009            conda-forge
   platformdirs                       4.5.1         pyhcf101f3_0             conda-forge
-  plotnine                           0.15.1        pyhd8ed1ab_0             conda-forge
+  plotnine                           0.15.2        pyhd8ed1ab_0             conda-forge
   pluggy                             1.6.0         pyhf9edf01_1             conda-forge
   prometheus-cpp                     1.3.0         h7938499_0               conda-forge
   prometheus_client                  0.23.1        pyhd8ed1ab_0             conda-forge

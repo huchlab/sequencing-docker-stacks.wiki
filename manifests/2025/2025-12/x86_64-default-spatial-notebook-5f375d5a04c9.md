@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-14T14:29:40Z
+- Build timestamp: 2025-12-15T04:38:46Z
 - Docker image: `quay.io/huchlab/spatial-notebook:5f375d5a04c9`
 - Docker image size: 10.7GB
 - Git commit SHA: [5f375d5a04c9728362a5c6305972ab9034e8d8a1](https://github.com/huchlab/sequencing-docker-stacks/commit/5f375d5a04c9728362a5c6305972ab9034e8d8a1)
@@ -664,7 +664,7 @@ List of packages in environment: "/opt/conda"
   pip                                25.3          pyh145f28c_0                  conda-forge
   pixman                             0.46.4        h54a6638_1                    conda-forge
   platformdirs                       4.5.1         pyhcf101f3_0                  conda-forge
-  plotnine                           0.15.1        pyhd8ed1ab_0                  conda-forge
+  plotnine                           0.15.2        pyhd8ed1ab_0                  conda-forge
   pluggy                             1.6.0         pyhf9edf01_1                  conda-forge
   ply                                3.11          pyhd8ed1ab_3                  conda-forge
   pooch                              1.8.2         pyhd8ed1ab_3                  conda-forge
