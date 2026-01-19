@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-01-17T11:48:38Z
+- Build timestamp: 2026-01-19T04:46:59Z
 - Docker image: `quay.io/huchlab/spatial-notebook:2b5a88786100`
 - Docker image size: 16.7GB
 - Git commit SHA: [2b5a8878610094ee4d021519f630ac3bc7feef17](https://github.com/huchlab/sequencing-docker-stacks/commit/2b5a8878610094ee4d021519f630ac3bc7feef17)
@@ -230,8 +230,8 @@ List of packages in environment: "/opt/conda"
   bioconductor-xvector               0.46.0        r44h8793571_2                 bioconda
   bioconductor-zellkonverter         1.16.0        r44hdfd78af_0                 bioconda
   bioconductor-zlibbioc              1.52.0        r44h59b44dc_2                 bioconda
-  biopython                          1.86          py313h6194ac5_0               conda-forge
-  black                              26.1a1        pypi_0                        pypi
+  biopython                          1.86          py313h6194ac5_1               conda-forge
+  black                              26.1.0        pypi_0                        pypi
   blas                               2.305         openblas                      conda-forge
   blas-devel                         3.11.0        5_h9678261_openblas           conda-forge
   bleach                             6.3.0         pyhcf101f3_0                  conda-forge
@@ -493,7 +493,7 @@ List of packages in environment: "/opt/conda"
   libgoogle-cloud                    2.39.0        h857b6ca_0                    conda-forge
   libgoogle-cloud-storage            2.39.0        h66d5b86_0                    conda-forge
   libgrpc                            1.73.1        h002f8c2_1                    conda-forge
-  libhwloc                           2.12.1        default_ha470c98_1003         conda-forge
+  libhwloc                           2.12.2        default_ha470c98_1000         conda-forge
   libhwy                             1.3.0         h81d0cf9_1                    conda-forge
   libiconv                           1.18          h90929bb_2                    conda-forge
   libjpeg-turbo                      3.1.2         he30d5cf_0                    conda-forge
@@ -592,7 +592,7 @@ List of packages in environment: "/opt/conda"
   mpg123                             1.32.9        h65af167_0                    conda-forge
   mpi                                1.0.1         mpich                         conda-forge
   mpi4py                             4.1.1         py313h7791370_102             conda-forge
-  mpich                              4.3.2         hea36144_101                  conda-forge
+  mpich                              4.3.2         hedaeb19_104                  conda-forge
   mpmath                             1.3.0         pyhd8ed1ab_1                  conda-forge
   msgpack-python                     1.1.2         py313he6111f0_1               conda-forge
   mudata                             0.3.2         pyhd8ed1ab_0                  conda-forge
@@ -668,7 +668,7 @@ List of packages in environment: "/opt/conda"
   pathspec                           1.0.3         pypi_0                        pypi
   patsy                              1.0.2         pyhcf101f3_0                  conda-forge
   pcre2                              10.47         hf841c20_0                    conda-forge
-  petsc                              3.24.3        real_hd5abd98_0               conda-forge
+  petsc                              3.24.3        real_ha34df6a_1               conda-forge
   petsc4py                           3.24.3        np2py310h774a33a_0            conda-forge
   pexpect                            4.9.0         pyhd8ed1ab_1                  conda-forge
   pillow                             12.1.0        py313h20c1486_0               conda-forge
@@ -832,7 +832,7 @@ List of packages in environment: "/opt/conda"
   r-fastcluster                      1.3.0         r44h08b74da_1                 conda-forge
   r-fastdummies                      1.7.5         r44hc72bb7e_1                 conda-forge
   r-fastmap                          1.2.0         r44h08b74da_2                 conda-forge
-  r-fastmatch                        1.1_6         r44h0557e7b_1                 conda-forge
+  r-fastmatch                        1.1_8         r44h0557e7b_0                 conda-forge
   r-feather                          0.4.0         r44hd601667_0                 conda-forge
   r-filelock                         1.0.3         r44h0557e7b_2                 conda-forge
   r-fitdistrplus                     1.2_4         r44hc72bb7e_1                 conda-forge
@@ -849,7 +849,7 @@ List of packages in environment: "/opt/conda"
   r-furrr                            0.3.1         r44hc72bb7e_4                 conda-forge
   r-futile.logger                    1.4.9         r44hc72bb7e_0                 conda-forge
   r-futile.options                   1.0.1         r44hc72bb7e_1006              conda-forge
-  r-future                           1.68.0        r44h785f33e_0                 conda-forge
+  r-future                           1.69.0        r44h785f33e_0                 conda-forge
   r-future.apply                     1.20.1        r44hc72bb7e_0                 conda-forge
   r-gargle                           1.6.0         r44h785f33e_1                 conda-forge
   r-gbrd                             0.4.12        r44hc72bb7e_2                 conda-forge
@@ -1019,7 +1019,7 @@ List of packages in environment: "/opt/conda"
   r-ragg                             1.5.0         r44hb2002b3_1                 conda-forge
   r-randomforest                     4.7_1.2       r44h6df9e4a_1                 conda-forge
   r-rann                             2.6.2         r44h08b74da_2                 conda-forge
-  r-rappdirs                         0.3.3         r44h0557e7b_4                 conda-forge
+  r-rappdirs                         0.3.4         r44h0557e7b_0                 conda-forge
   r-rbibutils                        2.4           r44h0557e7b_0                 conda-forge
   r-rcmdcheck                        1.4.0         r44h785f33e_4                 conda-forge
   r-rcolorbrewer                     1.1_3         r44h785f33e_4                 conda-forge
@@ -1225,7 +1225,7 @@ List of packages in environment: "/opt/conda"
   sqlite                             3.51.2        he8854b5_0                    conda-forge
   squidpy                            1.6.6         pypi_0                        pypi
   stack_data                         0.6.3         pyhd8ed1ab_1                  conda-forge
-  starlette                          0.51.0        pypi_0                        pypi
+  starlette                          0.52.1        pypi_0                        pypi
   statsmodels                        0.14.6        py313hcc1970c_0               conda-forge
   stdlib-list                        0.12.0        pyhd8ed1ab_0                  conda-forge
   superlu                            7.0.1         h8effc92_0                    conda-forge
@@ -1236,8 +1236,8 @@ List of packages in environment: "/opt/conda"
   sysroot_linux-aarch64              2.39          h934ec21_5                    conda-forge
   tabulate                           0.9.0         pyhcf101f3_3                  conda-forge
   tangram-sc                         1.0.4         pypi_0                        pypi
-  tbb                                2022.3.0      h0eac15c_1                    conda-forge
-  tbb-devel                          2022.3.0      h828ce58_1                    conda-forge
+  tbb                                2022.3.0      hfefdfc9_2                    conda-forge
+  tbb-devel                          2022.3.0      h0c06c11_2                    conda-forge
   tblib                              3.2.2         pyhcf101f3_0                  conda-forge
   tensorboard                        2.20.0        pyhe01879c_0                  conda-forge
   tensorboard-data-server            0.7.0         py313hba2fb49_4               conda-forge
@@ -1267,7 +1267,7 @@ List of packages in environment: "/opt/conda"
   typing_utils                       0.1.0         pyhd8ed1ab_1                  conda-forge
   tzdata                             2025c         hc9c84f9_1                    conda-forge
   tzlocal                            5.3.1         pyh8f84b5b_0                  conda-forge
-  ucx                                1.19.1        ha79f86a_0                    conda-forge
+  ucx                                1.20.0        h7c31d6f_0                    conda-forge
   ujson                              5.11.0        pypi_0                        pypi
   umap-learn                         0.5.11        py313hd81a959_0               conda-forge
   unixodbc                           2.3.14        h1344786_0                    conda-forge
@@ -1934,7 +1934,7 @@ farver               "farver"               "2.1.2"
 fastcluster          "fastcluster"          "1.3.0"
 fastDummies          "fastDummies"          "1.7.5"
 fastmap              "fastmap"              "1.2.0"
-fastmatch            "fastmatch"            "1.1-6"
+fastmatch            "fastmatch"            "1.1-8"
 feather              "feather"              "0.4.0"
 fgsea                "fgsea"                "1.32.2"
 filelock             "filelock"             "1.0.3"
@@ -1952,7 +1952,7 @@ fs                   "fs"                   "1.6.6"
 furrr                "furrr"                "0.3.1"
 futile.logger        "futile.logger"        "1.4.9"
 futile.options       "futile.options"       "1.0.1"
-future               "future"               "1.68.0"
+future               "future"               "1.69.0"
 future.apply         "future.apply"         "1.20.1"
 gargle               "gargle"               "1.6.0"
 gbRd                 "gbRd"                 "0.4.12"
@@ -2149,7 +2149,7 @@ R6                   "R6"                   "2.6.1"
 ragg                 "ragg"                 "1.5.0"
 randomForest         "randomForest"         "4.7-1.2"
 RANN                 "RANN"                 "2.6.2"
-rappdirs             "rappdirs"             "0.3.3"
+rappdirs             "rappdirs"             "0.3.4"
 rbibutils            "rbibutils"            "2.4"
 rcmdcheck            "rcmdcheck"            "1.4.0"
 RColorBrewer         "RColorBrewer"         "1.1-3"

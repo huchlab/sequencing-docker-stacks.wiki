@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-01-17T11:27:21Z
+- Build timestamp: 2026-01-19T04:27:28Z
 - Docker image: `quay.io/huchlab/sequencing-base-notebook:2b5a88786100`
 - Docker image size: 11.7GB
 - Git commit SHA: [2b5a8878610094ee4d021519f630ac3bc7feef17](https://github.com/huchlab/sequencing-docker-stacks/commit/2b5a8878610094ee4d021519f630ac3bc7feef17)
@@ -172,7 +172,7 @@ List of packages in environment: "/opt/conda"
   bioconductor-variantannotation     1.52.0        r44h15a9599_1            bioconda
   bioconductor-xvector               0.46.0        r44h15a9599_2            bioconda
   bioconductor-zlibbioc              1.52.0        r44h3df3fcb_2            bioconda
-  biopython                          1.86          py313h07c4f96_0          conda-forge
+  biopython                          1.86          py313h07c4f96_1          conda-forge
   blas                               2.305         openblas                 conda-forge
   blas-devel                         3.11.0        5_h1ea3ea9_openblas      conda-forge
   bleach                             6.3.0         pyhcf101f3_0             conda-forge
@@ -572,7 +572,7 @@ List of packages in environment: "/opt/conda"
   r-farver                           2.1.2         r44h3697838_2            conda-forge
   r-fastcluster                      1.3.0         r44h3697838_1            conda-forge
   r-fastmap                          1.2.0         r44h3697838_2            conda-forge
-  r-fastmatch                        1.1_6         r44h54b55ab_1            conda-forge
+  r-fastmatch                        1.1_8         r44h54b55ab_0            conda-forge
   r-feather                          0.4.0         r44h3697838_0            conda-forge
   r-filelock                         1.0.3         r44h54b55ab_2            conda-forge
   r-fontawesome                      0.5.3         r44hc72bb7e_1            conda-forge
@@ -587,7 +587,7 @@ List of packages in environment: "/opt/conda"
   r-furrr                            0.3.1         r44hc72bb7e_4            conda-forge
   r-futile.logger                    1.4.9         r44hc72bb7e_0            conda-forge
   r-futile.options                   1.0.1         r44hc72bb7e_1006         conda-forge
-  r-future                           1.68.0        r44h785f33e_0            conda-forge
+  r-future                           1.69.0        r44h785f33e_0            conda-forge
   r-future.apply                     1.20.1        r44hc72bb7e_0            conda-forge
   r-gargle                           1.6.0         r44h785f33e_1            conda-forge
   r-gbrd                             0.4.12        r44hc72bb7e_2            conda-forge
@@ -725,7 +725,7 @@ List of packages in environment: "/opt/conda"
   r-r6                               2.6.1         r44hc72bb7e_1            conda-forge
   r-ragg                             1.5.0         r44h9f1dc4d_1            conda-forge
   r-randomforest                     4.7_1.2       r44heaba542_1            conda-forge
-  r-rappdirs                         0.3.3         r44h54b55ab_4            conda-forge
+  r-rappdirs                         0.3.4         r44h54b55ab_0            conda-forge
   r-rbibutils                        2.4           r44h54b55ab_0            conda-forge
   r-rcmdcheck                        1.4.0         r44h785f33e_4            conda-forge
   r-rcolorbrewer                     1.1_3         r44h785f33e_4            conda-forge
@@ -1514,7 +1514,7 @@ fansi                "fansi"                "1.0.7"
 farver               "farver"               "2.1.2"
 fastcluster          "fastcluster"          "1.3.0"
 fastmap              "fastmap"              "1.2.0"
-fastmatch            "fastmatch"            "1.1-6"
+fastmatch            "fastmatch"            "1.1-8"
 feather              "feather"              "0.4.0"
 fgsea                "fgsea"                "1.32.2"
 filelock             "filelock"             "1.0.3"
@@ -1530,7 +1530,7 @@ fs                   "fs"                   "1.6.6"
 furrr                "furrr"                "0.3.1"
 futile.logger        "futile.logger"        "1.4.9"
 futile.options       "futile.options"       "1.0.1"
-future               "future"               "1.68.0"
+future               "future"               "1.69.0"
 future.apply         "future.apply"         "1.20.1"
 gargle               "gargle"               "1.6.0"
 gbRd                 "gbRd"                 "0.4.12"
@@ -1684,7 +1684,7 @@ R.utils              "R.utils"              "2.13.0"
 R6                   "R6"                   "2.6.1"
 ragg                 "ragg"                 "1.5.0"
 randomForest         "randomForest"         "4.7-1.2"
-rappdirs             "rappdirs"             "0.3.3"
+rappdirs             "rappdirs"             "0.3.4"
 rbibutils            "rbibutils"            "2.4"
 rcmdcheck            "rcmdcheck"            "1.4.0"
 RColorBrewer         "RColorBrewer"         "1.1-3"
