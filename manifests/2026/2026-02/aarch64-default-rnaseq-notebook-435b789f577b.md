@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-17T13:24:58Z
+- Build timestamp: 2026-02-23T05:21:33Z
 - Docker image: `quay.io/huchlab/rnaseq-notebook:435b789f577b`
 - Docker image size: 16.2GB
 - Git commit SHA: [435b789f577b186ff86388058e3226e8ce3710dd](https://github.com/huchlab/sequencing-docker-stacks/commit/435b789f577b186ff86388058e3226e8ce3710dd)

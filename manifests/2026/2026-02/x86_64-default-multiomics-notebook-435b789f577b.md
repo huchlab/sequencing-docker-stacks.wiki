@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-17T13:44:35Z
+- Build timestamp: 2026-02-23T05:35:10Z
 - Docker image: `quay.io/huchlab/multiomics-notebook:435b789f577b`
-- Docker image size: 17.4GB
+- Docker image size: 17.5GB
 - Git commit SHA: [435b789f577b186ff86388058e3226e8ce3710dd](https://github.com/huchlab/sequencing-docker-stacks/commit/435b789f577b186ff86388058e3226e8ce3710dd)
 - Git commit message:
 
@@ -43,7 +43,7 @@ Python 3.13.12
        virtual packages : __archspec=1=zen2
                           __conda=26.1.0=0
                           __glibc=2.39=0
-                          __linux=6.14.0=0
+                          __linux=6.11.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -58,7 +58,7 @@ Python 3.13.12
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.1.0 requests/2.32.5 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
+             user-agent : conda/26.1.0 requests/2.32.5 CPython/3.13.12 Linux/6.11.0-1018-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -80,7 +80,7 @@ Python 3.13.12
  populated config files : /home/jovyan/.condarc
                           /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.14.0=0
+                          __linux=6.11.0=0
                           __glibc=2.39=0
                           __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
@@ -1818,7 +1818,7 @@ class                "class"                "7.3-23"
 cli                  "cli"                  "3.6.5"
 clipr                "clipr"                "0.8.0"
 clock                "clock"                "0.7.4"
-clue                 "clue"                 "0.3-66"
+clue                 "clue"                 "0.3-67"
 cluster              "cluster"              "2.1.8.2"
 clusterProfiler      "clusterProfiler"      "4.14.6"
 clustree             "clustree"             "0.5.1"
@@ -1899,7 +1899,7 @@ furrr                "furrr"                "0.3.1"
 futile.logger        "futile.logger"        "1.4.9"
 futile.options       "futile.options"       "1.0.1"
 future               "future"               "1.69.0"
-future.apply         "future.apply"         "1.20.1"
+future.apply         "future.apply"         "1.20.2"
 gargle               "gargle"               "1.6.1"
 gbRd                 "gbRd"                 "0.4.12"
 gdtools              "gdtools"              "0.5.0"
@@ -1918,7 +1918,7 @@ ggbump               "ggbump"               "0.1.0"
 ggforce              "ggforce"              "0.5.0"
 ggfun                "ggfun"                "0.2.0"
 ggh4x                "ggh4x"                "0.3.1"
-ggiraph              "ggiraph"              "0.9.5"
+ggiraph              "ggiraph"              "0.9.6"
 ggnewscale           "ggnewscale"           "0.5.2"
 ggplot2              "ggplot2"              "4.0.2"
 ggplotify            "ggplotify"            "0.1.3"
@@ -1951,12 +1951,12 @@ GPfit                "GPfit"                "1.0-9"
 gplots               "gplots"               "3.3.0"
 graph                "graph"                "1.84.1"
 graphics             "graphics"             "4.4.3"
-graphlayouts         "graphlayouts"         "1.2.2"
+graphlayouts         "graphlayouts"         "1.2.3"
 grDevices            "grDevices"            "4.4.3"
 grid                 "grid"                 "4.4.3"
 gridExtra            "gridExtra"            "2.3"
 gridGraphics         "gridGraphics"         "0.5-1"
-gridtext             "gridtext"             "0.1.5"
+gridtext             "gridtext"             "0.1.6"
 grImport             "grImport"             "0.9-7"
 gson                 "gson"                 "0.1.0"
 gtable               "gtable"               "0.3.6"
@@ -2123,7 +2123,7 @@ RcppProgress         "RcppProgress"         "0.4.2"
 RcppTOML             "RcppTOML"             "0.2.3"
 RCurl                "RCurl"                "1.98-1.17"
 Rdpack               "Rdpack"               "2.6.6"
-readr                "readr"                "2.1.6"
+readr                "readr"                "2.2.0"
 readxl               "readxl"               "1.4.5"
 recipes              "recipes"              "1.3.1"
 reformulas           "reformulas"           "0.4.4"
@@ -2182,7 +2182,7 @@ SeuratObject         "SeuratObject"         "5.3.0"
 sfd                  "sfd"                  "0.1.0"
 shadowtext           "shadowtext"           "0.1.6"
 shape                "shape"                "1.4.6.1"
-shiny                "shiny"                "1.12.1"
+shiny                "shiny"                "1.13.0"
 SingleCellExperiment "SingleCellExperiment" "1.28.1"
 sitmo                "sitmo"                "2.0.2"
 slam                 "slam"                 "0.1-55"
@@ -2238,7 +2238,7 @@ topGO                "topGO"                "2.58.0"
 trackViewer          "trackViewer"          "1.42.0"
 treeio               "treeio"               "1.30.0"
 triebeard            "triebeard"            "0.4.1"
-tseries              "tseries"              "0.10-59"
+tseries              "tseries"              "0.10-60"
 TTR                  "TTR"                  "0.24.4"
 tune                 "tune"                 "2.0.1"
 tweenr               "tweenr"               "2.0.3"
@@ -2273,7 +2273,7 @@ XML                  "XML"                  "3.99-0.22"
 xml2                 "xml2"                 "1.5.2"
 xmlparsedata         "xmlparsedata"         "1.0.5"
 xopen                "xopen"                "1.0.1"
-xtable               "xtable"               "1.8-4"
+xtable               "xtable"               "1.8-8"
 xts                  "xts"                  "0.14.1"
 XVector              "XVector"              "0.46.0"
 yaml                 "yaml"                 "2.3.12"
@@ -2298,9 +2298,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × AMD EPYC 7763 64-Core Processor
+  CPU: 4 × AMD EPYC 9V74 80-Core Processor
   WORD_SIZE: 64
-  LLVM: libLLVM-18.1.7 (ORCJIT, znver3)
+  LLVM: libLLVM-18.1.7 (ORCJIT, znver4)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:

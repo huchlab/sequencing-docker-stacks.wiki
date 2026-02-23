@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-17T13:32:03Z
+- Build timestamp: 2026-02-23T05:26:59Z
 - Docker image: `quay.io/huchlab/singlecell-gpu-notebook:435b789f577b`
 - Docker image size: 16.6GB
 - Git commit SHA: [435b789f577b186ff86388058e3226e8ce3710dd](https://github.com/huchlab/sequencing-docker-stacks/commit/435b789f577b186ff86388058e3226e8ce3710dd)

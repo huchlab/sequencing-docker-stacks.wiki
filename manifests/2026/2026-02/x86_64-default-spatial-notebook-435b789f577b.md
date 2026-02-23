@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-17T13:41:01Z
+- Build timestamp: 2026-02-23T05:30:45Z
 - Docker image: `quay.io/huchlab/spatial-notebook:435b789f577b`
 - Docker image size: 18.5GB
 - Git commit SHA: [435b789f577b186ff86388058e3226e8ce3710dd](https://github.com/huchlab/sequencing-docker-stacks/commit/435b789f577b186ff86388058e3226e8ce3710dd)
@@ -43,7 +43,7 @@ Python 3.13.12
        virtual packages : __archspec=1=zen2
                           __conda=26.1.0=0
                           __glibc=2.39=0
-                          __linux=6.14.0=0
+                          __linux=6.11.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -58,7 +58,7 @@ Python 3.13.12
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.1.0 requests/2.32.5 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
+             user-agent : conda/26.1.0 requests/2.32.5 CPython/3.13.12 Linux/6.11.0-1018-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -80,7 +80,7 @@ Python 3.13.12
  populated config files : /home/jovyan/.condarc
                           /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.14.0=0
+                          __linux=6.11.0=0
                           __glibc=2.39=0
                           __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
@@ -1320,7 +1320,7 @@ List of packages in environment: "/opt/conda"
   traitlets                          5.14.3        pyhd8ed1ab_1                  conda-forge
   truststore                         0.10.4        pyhcf101f3_0                  conda-forge
   typeguard                          4.5.0         pypi_0                        pypi
-  typer                              0.24.0        pypi_0                        pypi
+  typer                              0.24.1        pypi_0                        pypi
   typing-extensions                  4.15.0        h396c80c_0                    conda-forge
   typing-inspection                  0.4.2         pyhd8ed1ab_1                  conda-forge
   typing_extensions                  4.15.0        pyhcf101f3_0                  conda-forge
@@ -1350,7 +1350,7 @@ List of packages in environment: "/opt/conda"
   xarray-dataclass                   3.0.0         pyhd8ed1ab_1                  conda-forge
   xarray-datatree                    0.0.14        pypi_0                        pypi
   xarray-schema                      0.0.3         pypi_0                        pypi
-  xarray-spatial                     0.5.2         pypi_0                        pypi
+  xarray-spatial                     0.5.3         pypi_0                        pypi
   xcb-util                           0.4.1         h4f16b4b_2                    conda-forge
   xcb-util-image                     0.4.0         hb711507_2                    conda-forge
   xcb-util-keysyms                   0.4.1         hb711507_0                    conda-forge
