@@ -30,9 +30,10 @@ In the tables below, each line represents:
 
 | Month                  |   Builds |   Images | Commits                                                                                                   |
 |------------------------|----------|----------|-----------------------------------------------------------------------------------------------------------|
+| [`2026-03`](./2026-03) |        0 |       26 | [2](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2026-03-01&until=2026-03-31)  |
 | [`2026-02`](./2026-02) |        0 |      210 | [34](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2026-02-01&until=2026-02-28) |
 | [`2026-01`](./2026-01) |        0 |      178 | [45](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2026-01-01&until=2026-01-31) |
-| **Total**              |        0 |      388 | [79](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2026-01-01&until=2026-12-31) |
+| **Total**              |        0 |      414 | [81](https://github.com/huchlab/sequencing-docker-stacks/commits/main/?since=2026-01-01&until=2026-12-31) |
 
 ## 2025
 
