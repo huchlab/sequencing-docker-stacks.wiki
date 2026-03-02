@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-01T00:36:02Z
+- Build timestamp: 2026-03-02T05:49:03Z
 - Docker image: `quay.io/huchlab/spatial-gpu-notebook:f049f88f7e34`
-- Docker image size: 18.7GB
+- Docker image size: 19GB
 - Git commit SHA: [f049f88f7e347b8941a4d6747b91baddbcc42e35](https://github.com/huchlab/sequencing-docker-stacks/commit/f049f88f7e347b8941a4d6747b91baddbcc42e35)
 - Git commit message:
 
@@ -478,7 +478,7 @@ List of packages in environment: "/opt/conda"
   libccolamd                         3.3.4         h6ed72c6_7100102              conda-forge
   libcholmod                         5.3.1         h3b6fcec_7100102              conda-forge
   libclang-cpp21.1                   21.1.8        default_he95a3c9_3            conda-forge
-  libclang13                         21.1.8        default_h94a09a5_3            conda-forge
+  libclang13                         22.1.0        default_h94a09a5_0            conda-forge
   libcolamd                          3.3.4         h6ed72c6_7100102              conda-forge
   libcrc32c                          1.1.2         h01db608_0                    conda-forge
   libcups                            2.3.3         h5cdc715_5                    conda-forge
@@ -521,6 +521,7 @@ List of packages in environment: "/opt/conda"
   liblapacke                         3.11.0        5_hb558247_openblas           conda-forge
   libleidenalg                       0.12.0        hfefdfc9_0                    conda-forge
   libllvm21                          21.1.8        hfd2ba90_0                    conda-forge
+  libllvm22                          22.1.0        hfd2ba90_0                    conda-forge
   liblzma                            5.8.2         he30d5cf_0                    conda-forge
   libmamba                           2.5.0         hc712cdd_0                    conda-forge
   libmamba-spdlog                    2.5.0         h3ad78e7_0                    conda-forge
@@ -1311,7 +1312,7 @@ List of packages in environment: "/opt/conda"
   traitlets                          5.14.3        pyhd8ed1ab_1                  conda-forge
   truststore                         0.10.4        pyhcf101f3_0                  conda-forge
   typeguard                          4.5.0         pypi_0                        pypi
-  typer                              0.24.0        pypi_0                        pypi
+  typer                              0.24.1        pypi_0                        pypi
   typing-extensions                  4.15.0        h396c80c_0                    conda-forge
   typing-inspection                  0.4.2         pyhd8ed1ab_1                  conda-forge
   typing_extensions                  4.15.0        pyhcf101f3_0                  conda-forge
@@ -1341,14 +1342,14 @@ List of packages in environment: "/opt/conda"
   xarray-dataclass                   3.0.0         pyhd8ed1ab_1                  conda-forge
   xarray-datatree                    0.0.14        pypi_0                        pypi
   xarray-schema                      0.0.3         pypi_0                        pypi
-  xarray-spatial                     0.5.2         pypi_0                        pypi
+  xarray-spatial                     0.6.0         pypi_0                        pypi
   xcb-util                           0.4.1         hca56bd8_2                    conda-forge
   xcb-util-image                     0.4.0         h5c728e9_2                    conda-forge
   xcb-util-keysyms                   0.4.1         h5c728e9_0                    conda-forge
   xcb-util-renderutil                0.3.10        h5c728e9_0                    conda-forge
   xcb-util-wm                        0.4.2         h5c728e9_0                    conda-forge
   xgboost                            3.2.0         cpu_pyhb39878e_0              conda-forge
-  xkeyboard-config                   2.46          he30d5cf_0                    conda-forge
+  xkeyboard-config                   2.47          he30d5cf_0                    conda-forge
   xlrd                               2.0.2         pyhd8ed1ab_0                  conda-forge
   xlsxwriter                         3.2.9         pyhd8ed1ab_0                  conda-forge
   xmltodict                          1.0.3         pyhcf101f3_0                  conda-forge

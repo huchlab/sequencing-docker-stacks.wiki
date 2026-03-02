@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-01T00:24:00Z
+- Build timestamp: 2026-03-02T05:13:21Z
 - Docker image: `quay.io/huchlab/sequencing-base-notebook:f049f88f7e34`
-- Docker image size: 13.2GB
+- Docker image size: 13.3GB
 - Git commit SHA: [f049f88f7e347b8941a4d6747b91baddbcc42e35](https://github.com/huchlab/sequencing-docker-stacks/commit/f049f88f7e347b8941a4d6747b91baddbcc42e35)
 - Git commit message:
 
@@ -465,10 +465,11 @@ List of packages in environment: "/opt/conda"
   pcre2                              10.47         haa7fec5_0               conda-forge
   pexpect                            4.9.0         pyhd8ed1ab_1             conda-forge
   pillow                             12.1.1        py313h80991f8_0          conda-forge
-  pingouin                           0.5.5         pyhd8ed1ab_1             conda-forge
+  pingouin                           0.6.0         pyhd8ed1ab_0             conda-forge
   pip                                26.0.1        pyh145f28c_0             conda-forge
   pixman                             0.46.4        h54a6638_1               conda-forge
   platformdirs                       4.9.2         pyhcf101f3_0             conda-forge
+  plotly                             6.5.2         pyhd8ed1ab_0             conda-forge
   plotnine                           0.15.3        pyhd8ed1ab_0             conda-forge
   pluggy                             1.6.0         pyhf9edf01_1             conda-forge
   polars                             1.38.1        pyh6a1acc5_0             conda-forge
@@ -661,7 +662,7 @@ List of packages in environment: "/opt/conda"
   r-latticeextra                     0.6_31        r44hc72bb7e_0            conda-forge
   r-lava                             1.8.2         r44hc72bb7e_0            conda-forge
   r-lazyeval                         0.2.2         r44h54b55ab_6            conda-forge
-  r-lhs                              1.2.0         r44h3697838_1            conda-forge
+  r-lhs                              1.2.1         r44h3697838_0            conda-forge
   r-lifecycle                        1.0.5         r44hc72bb7e_0            conda-forge
   r-lintr                            3.3.0_1       r44hc72bb7e_0            conda-forge
   r-listenv                          0.10.0        r44hc72bb7e_0            conda-forge
@@ -910,7 +911,7 @@ List of packages in environment: "/opt/conda"
   unixodbc                           2.3.14        h69e2008_0               conda-forge
   uri-template                       1.3.0         pyhd8ed1ab_1             conda-forge
   urllib3                            2.6.3         pyhd8ed1ab_0             conda-forge
-  uv                                 0.10.4        h6dd6661_0               conda-forge
+  uv                                 0.10.7        h6dd6661_0               conda-forge
   wcwidth                            0.6.0         pyhd8ed1ab_0             conda-forge
   webcolors                          25.10.0       pyhd8ed1ab_0             conda-forge
   webencodings                       0.5.1         pyhd8ed1ab_3             conda-forge
@@ -1624,7 +1625,7 @@ lattice              "lattice"              "0.22-9"
 latticeExtra         "latticeExtra"         "0.6-31"
 lava                 "lava"                 "1.8.2"
 lazyeval             "lazyeval"             "0.2.2"
-lhs                  "lhs"                  "1.2.0"
+lhs                  "lhs"                  "1.2.1"
 lifecycle            "lifecycle"            "1.0.5"
 lintr                "lintr"                "3.3.0-1"
 listenv              "listenv"              "0.10.0"

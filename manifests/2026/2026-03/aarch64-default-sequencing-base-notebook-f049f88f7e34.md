@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-01T00:21:11Z
+- Build timestamp: 2026-03-02T05:09:55Z
 - Docker image: `quay.io/huchlab/sequencing-base-notebook:f049f88f7e34`
-- Docker image size: 12.9GB
+- Docker image size: 13GB
 - Git commit SHA: [f049f88f7e347b8941a4d6747b91baddbcc42e35](https://github.com/huchlab/sequencing-docker-stacks/commit/f049f88f7e347b8941a4d6747b91baddbcc42e35)
 - Git commit message:
 
@@ -464,10 +464,11 @@ List of packages in environment: "/opt/conda"
   pcre2                              10.47         hf841c20_0               conda-forge
   pexpect                            4.9.0         pyhd8ed1ab_1             conda-forge
   pillow                             12.1.1        py313h20c1486_0          conda-forge
-  pingouin                           0.5.5         pyhd8ed1ab_1             conda-forge
+  pingouin                           0.6.0         pyhd8ed1ab_0             conda-forge
   pip                                26.0.1        pyh145f28c_0             conda-forge
   pixman                             0.46.4        h7ac5ae9_1               conda-forge
   platformdirs                       4.9.2         pyhcf101f3_0             conda-forge
+  plotly                             6.5.2         pyhd8ed1ab_0             conda-forge
   plotnine                           0.15.3        pyhd8ed1ab_0             conda-forge
   pluggy                             1.6.0         pyhf9edf01_1             conda-forge
   polars                             1.38.1        pyh6a1acc5_0             conda-forge
@@ -555,7 +556,7 @@ List of packages in environment: "/opt/conda"
   r-curl                             7.0.0         r44hd8a8d9c_1            conda-forge
   r-cyclocomp                        1.1.1         r44hc72bb7e_2            conda-forge
   r-data.table                       1.17.8        r44hf793dc1_1            conda-forge
-  r-dbi                              1.2.3         r44hc72bb7e_2            conda-forge
+  r-dbi                              1.3.0         r44hc72bb7e_0            conda-forge
   r-dbplyr                           2.5.2         r44hc72bb7e_0            conda-forge
   r-deldir                           2.0_4         r44h6df9e4a_2            conda-forge
   r-deriv                            4.2.0         r44hc72bb7e_1            conda-forge
@@ -603,7 +604,7 @@ List of packages in environment: "/opt/conda"
   r-getoptlong                       1.1.0         r44hc72bb7e_0            conda-forge
   r-ggally                           2.4.0         r44hc72bb7e_1            conda-forge
   r-ggplot2                          4.0.2         r44h785f33e_0            conda-forge
-  r-ggpubr                           0.6.2         r44hc72bb7e_0            conda-forge
+  r-ggpubr                           0.6.3         r44hc72bb7e_0            conda-forge
   r-ggrepel                          0.9.6         r44h08b74da_2            conda-forge
   r-ggsci                            4.2.0         r44hc72bb7e_0            conda-forge
   r-ggsignif                         0.6.4         r44hc72bb7e_3            conda-forge
@@ -655,7 +656,7 @@ List of packages in environment: "/opt/conda"
   r-labelled                         2.16.0        r44hc72bb7e_0            conda-forge
   r-lambda.r                         1.2.4         r44hc72bb7e_5            conda-forge
   r-languageserver                   0.3.16        r44h0557e7b_2            conda-forge
-  r-later                            1.4.6         r44h08b74da_0            conda-forge
+  r-later                            1.4.7         r44h08b74da_0            conda-forge
   r-lattice                          0.22_9        r44h0557e7b_0            conda-forge
   r-latticeextra                     0.6_31        r44hc72bb7e_0            conda-forge
   r-lava                             1.8.2         r44hc72bb7e_0            conda-forge
@@ -689,7 +690,7 @@ List of packages in environment: "/opt/conda"
   r-nnet                             7.3_20        r44h0557e7b_1            conda-forge
   r-numderiv                         2016.8_1.1    r44hc72bb7e_7            conda-forge
   r-nycflights13                     1.0.2         r44h785f33e_5            conda-forge
-  r-openssl                          2.3.4         r44h254ea06_0            conda-forge
+  r-openssl                          2.3.5         r44h37c386a_0            conda-forge
   r-openxlsx                         4.2.8.1       r44h08b74da_0            conda-forge
   r-otel                             0.2.0         r44hc72bb7e_1            conda-forge
   r-paletteer                        1.7.0         r44h785f33e_0            conda-forge
@@ -830,8 +831,8 @@ List of packages in environment: "/opt/conda"
   r-xml2                             1.5.2         r44h15e677e_0            conda-forge
   r-xmlparsedata                     1.0.5         r44hc72bb7e_4            conda-forge
   r-xopen                            1.0.1         r44hc72bb7e_2            conda-forge
-  r-xtable                           1.8_4         r44hc72bb7e_7            conda-forge
-  r-xts                              0.14.1        r44h0557e7b_1            conda-forge
+  r-xtable                           1.8_8         r44hc72bb7e_0            conda-forge
+  r-xts                              0.14.2        r44h0557e7b_0            conda-forge
   r-yaml                             2.3.12        r44h0557e7b_0            conda-forge
   r-yardstick                        1.3.2         r44h0557e7b_1            conda-forge
   r-yulab.utils                      0.2.4         r44hc72bb7e_0            conda-forge
@@ -909,7 +910,7 @@ List of packages in environment: "/opt/conda"
   unixodbc                           2.3.14        h1344786_0               conda-forge
   uri-template                       1.3.0         pyhd8ed1ab_1             conda-forge
   urllib3                            2.6.3         pyhd8ed1ab_0             conda-forge
-  uv                                 0.10.4        hf7c115b_0               conda-forge
+  uv                                 0.10.7        hf7c115b_0               conda-forge
   wcwidth                            0.6.0         pyhd8ed1ab_0             conda-forge
   webcolors                          25.10.0       pyhd8ed1ab_0             conda-forge
   webencodings                       0.5.1         pyhd8ed1ab_3             conda-forge
@@ -1494,7 +1495,7 @@ curl                 "curl"                 "7.0.0"
 cyclocomp            "cyclocomp"            "1.1.1"
 data.table           "data.table"           "1.17.8"
 datasets             "datasets"             "4.4.3"
-DBI                  "DBI"                  "1.2.3"
+DBI                  "DBI"                  "1.3.0"
 dbplyr               "dbplyr"               "2.5.2"
 DelayedArray         "DelayedArray"         "0.32.0"
 deldir               "deldir"               "2.0-4"
@@ -1552,7 +1553,7 @@ gert                 "gert"                 "2.3.1"
 GetoptLong           "GetoptLong"           "1.1.0"
 GGally               "GGally"               "2.4.0"
 ggplot2              "ggplot2"              "4.0.2"
-ggpubr               "ggpubr"               "0.6.2"
+ggpubr               "ggpubr"               "0.6.3"
 ggrepel              "ggrepel"              "0.9.6"
 ggsci                "ggsci"                "4.2.0"
 ggsignif             "ggsignif"             "0.6.4"
@@ -1614,7 +1615,7 @@ labeling             "labeling"             "0.4.3"
 labelled             "labelled"             "2.16.0"
 lambda.r             "lambda.r"             "1.2.4"
 languageserver       "languageserver"       "0.3.16"
-later                "later"                "1.4.6"
+later                "later"                "1.4.7"
 lattice              "lattice"              "0.22-9"
 latticeExtra         "latticeExtra"         "0.6-31"
 lava                 "lava"                 "1.8.2"
@@ -1650,7 +1651,7 @@ nloptr               "nloptr"               "2.2.1"
 nnet                 "nnet"                 "7.3-20"
 numDeriv             "numDeriv"             "2016.8-1.1"
 nycflights13         "nycflights13"         "1.0.2"
-openssl              "openssl"              "2.3.4"
+openssl              "openssl"              "2.3.5"
 openxlsx             "openxlsx"             "4.2.8.1"
 org.Hs.eg.db         "org.Hs.eg.db"         "3.20.0"
 org.Mm.eg.db         "org.Mm.eg.db"         "3.20.0"
@@ -1818,8 +1819,8 @@ XML                  "XML"                  "3.99-0.22"
 xml2                 "xml2"                 "1.5.2"
 xmlparsedata         "xmlparsedata"         "1.0.5"
 xopen                "xopen"                "1.0.1"
-xtable               "xtable"               "1.8-4"
-xts                  "xts"                  "0.14.1"
+xtable               "xtable"               "1.8-8"
+xts                  "xts"                  "0.14.2"
 XVector              "XVector"              "0.46.0"
 yaml                 "yaml"                 "2.3.12"
 yardstick            "yardstick"            "1.3.2"

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-01T00:39:54Z
+- Build timestamp: 2026-03-02T06:00:54Z
 - Docker image: `quay.io/huchlab/multiomics-gpu-notebook:f049f88f7e34`
 - Docker image size: 42.2GB
 - Git commit SHA: [f049f88f7e347b8941a4d6747b91baddbcc42e35](https://github.com/huchlab/sequencing-docker-stacks/commit/f049f88f7e347b8941a4d6747b91baddbcc42e35)
@@ -58,7 +58,7 @@ Python 3.13.12
 ```text
        libmamba version : 2.5.0
           mamba version : 2.5.0
-           curl version : libcurl/8.18.0 OpenSSL/3.6.1 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.67.0 mit-krb5/1.21.3
+           curl version : libcurl/8.18.0 OpenSSL/3.6.1 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.67.0 mit-krb5/1.22.2
      libarchive version : libarchive 3.8.5 zlib/1.3.1 liblzma/5.8.2 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.4 libb2/bundled
        envs directories : /opt/conda/envs
           package cache : /opt/conda/pkgs
@@ -297,12 +297,12 @@ List of packages in environment: "/opt/conda"
   cudf                               25.12.00      cuda13_py313_251210_580975be                  rapidsai
   cudf-polars                        25.12.00      cuda13_py313_251210_580975be                  rapidsai
   cudf_kafka                         25.12.00      cuda13_py313_251210_580975be                  rapidsai
-  cudnn                              9.19.0.56     h8dc9f98_0                                    nvidia
+  cudnn                              9.19.1.2      h8dc9f98_0                                    nvidia
   cugraph                            25.12.02      cuda13_py313_251211_9765e20f                  rapidsai
   cuml                               25.12.00      cuda13_py313_251211_5c22c200                  rapidsai
   cupy                               13.6.0        py313h1bad292_2                               conda-forge
   cupy-core                          13.6.0        py313h407dc6c_2                               conda-forge
-  curl                               8.18.0        h7bfdcfb_0                                    conda-forge
+  curl                               8.18.0        hc57f145_1                                    conda-forge
   cusparselt                         0.8.1.1       hd1a616c_0                                    nvidia
   custreamz                          25.12.00      cuda13_py313_251210_580975be                  rapidsai
   cutensor                           2.5.0         0                                             nvidia
@@ -312,7 +312,7 @@ List of packages in environment: "/opt/conda"
   cvxpy                              1.7.5         py313h3e62c8d_1                               conda-forge
   cvxpy-base                         1.7.5         np2py313h47dcceb_1                            conda-forge
   cycler                             0.12.1        pyhcf101f3_2                                  conda-forge
-  cyrus-sasl                         2.1.28        h6c5dea3_0                                    conda-forge
+  cyrus-sasl                         2.1.28        h6598af7_1                                    conda-forge
   cytetype                           0.13.0        pypi_0                                        pypi
   cython                             3.2.4         py313h4aae401_0                               conda-forge
   cytoolz                            1.1.0         py313he149459_1                               conda-forge
@@ -465,7 +465,7 @@ List of packages in environment: "/opt/conda"
   kernel-headers_linux-aarch64       6.12.0        h05a177a_5                                    conda-forge
   keyutils                           1.6.3         h86ecc28_0                                    conda-forge
   kiwisolver                         1.4.9         py313h314c631_2                               conda-forge
-  krb5                               1.21.3        h50a48e9_0                                    conda-forge
+  krb5                               1.22.2        hfd895c2_0                                    conda-forge
   lark                               1.3.1         pyhd8ed1ab_0                                  conda-forge
   lazy-loader                        0.4           pyhd8ed1ab_2                                  conda-forge
   lazy_loader                        0.4           pyhd8ed1ab_2                                  conda-forge
@@ -503,8 +503,8 @@ List of packages in environment: "/opt/conda"
   libcucim                           25.12.00      cuda13_251210_ghg0ea8217_gn0_ph5a96c80        rapidsai
   libcudf                            25.12.00      cuda13_251210_580975be                        rapidsai
   libcudf_kafka                      25.12.00      cuda13_251210_580975be                        rapidsai
-  libcudnn                           9.19.0.56     h1e71286_0                                    nvidia
-  libcudnn-dev                       9.19.0.56     h8dc9f98_0                                    nvidia
+  libcudnn                           9.19.1.2      h1e71286_0                                    nvidia
+  libcudnn-dev                       9.19.1.2      h8dc9f98_0                                    nvidia
   libcufft                           12.0.0.61     ha8fb87e_0                                    nvidia
   libcufile                          1.15.1.6      h1c78503_0                                    nvidia
   libcufile-dev                      1.15.1.6      h1c78503_0                                    nvidia
@@ -514,7 +514,7 @@ List of packages in environment: "/opt/conda"
   libcumlprims                       25.12.00      cuda13_py310_251211_7e1ef293                  rapidsai
   libcurand                          10.4.0.35     h384c9aa_0                                    nvidia
   libcurand-dev                      10.4.0.35     h384c9aa_0                                    nvidia
-  libcurl                            8.18.0        h7bfdcfb_0                                    conda-forge
+  libcurl                            8.18.0        hc57f145_1                                    conda-forge
   libcusolver                        12.0.4.66     h34abbe7_0                                    nvidia
   libcusolver-dev                    12.0.4.66     h34abbe7_0                                    nvidia
   libcusparse                        12.6.3.3      hd4f7d49_0                                    nvidia
@@ -726,7 +726,7 @@ List of packages in environment: "/opt/conda"
   nvidia-nccl-cu13                   2.27.7        pypi_0                                        pypi
   nvidia-nvjitlink                   13.0.39       pypi_0                                        pypi
   nvidia-nvjitlink-cu12              12.9.86       pypi_0                                        pypi
-  nvidia-nvshmem-cu12                3.5.19        pypi_0                                        pypi
+  nvidia-nvshmem-cu12                3.5.21        pypi_0                                        pypi
   nvidia-nvshmem-cu13                3.3.24        pypi_0                                        pypi
   nvidia-nvtx                        13.0.39       pypi_0                                        pypi
   nvtx                               0.2.14        py313he149459_1                               conda-forge
@@ -1972,7 +1972,7 @@ class                "class"                "7.3-23"
 cli                  "cli"                  "3.6.5"
 clipr                "clipr"                "0.8.0"
 clock                "clock"                "0.7.4"
-clue                 "clue"                 "0.3-66"
+clue                 "clue"                 "0.3-67"
 cluster              "cluster"              "2.1.8.2"
 clusterProfiler      "clusterProfiler"      "4.14.6"
 clustree             "clustree"             "0.5.1"
@@ -1995,7 +1995,7 @@ curl                 "curl"                 "7.0.0"
 cyclocomp            "cyclocomp"            "1.1.1"
 data.table           "data.table"           "1.18.2.1"
 datasets             "datasets"             "4.4.3"
-DBI                  "DBI"                  "1.2.3"
+DBI                  "DBI"                  "1.3.0"
 dbplyr               "dbplyr"               "2.5.2"
 decoupleR            "decoupleR"            "2.12.0"
 DelayedArray         "DelayedArray"         "0.32.0"
@@ -2053,7 +2053,7 @@ furrr                "furrr"                "0.3.1"
 futile.logger        "futile.logger"        "1.4.9"
 futile.options       "futile.options"       "1.0.1"
 future               "future"               "1.69.0"
-future.apply         "future.apply"         "1.20.1"
+future.apply         "future.apply"         "1.20.2"
 gargle               "gargle"               "1.6.1"
 gbRd                 "gbRd"                 "0.4.12"
 gdtools              "gdtools"              "0.5.0"
@@ -2072,11 +2072,11 @@ ggbump               "ggbump"               "0.1.0"
 ggforce              "ggforce"              "0.5.0"
 ggfun                "ggfun"                "0.2.0"
 ggh4x                "ggh4x"                "0.3.1"
-ggiraph              "ggiraph"              "0.9.5"
+ggiraph              "ggiraph"              "0.9.6"
 ggnewscale           "ggnewscale"           "0.5.2"
 ggplot2              "ggplot2"              "4.0.2"
 ggplotify            "ggplotify"            "0.1.3"
-ggpubr               "ggpubr"               "0.6.2"
+ggpubr               "ggpubr"               "0.6.3"
 ggraph               "ggraph"               "2.2.2"
 ggrastr              "ggrastr"              "1.0.2"
 ggrepel              "ggrepel"              "0.9.6"
@@ -2105,12 +2105,12 @@ GPfit                "GPfit"                "1.0-9"
 gplots               "gplots"               "3.3.0"
 graph                "graph"                "1.84.1"
 graphics             "graphics"             "4.4.3"
-graphlayouts         "graphlayouts"         "1.2.2"
+graphlayouts         "graphlayouts"         "1.2.3"
 grDevices            "grDevices"            "4.4.3"
 grid                 "grid"                 "4.4.3"
 gridExtra            "gridExtra"            "2.3"
 gridGraphics         "gridGraphics"         "0.5-1"
-gridtext             "gridtext"             "0.1.5"
+gridtext             "gridtext"             "0.1.6"
 grImport             "grImport"             "0.9-7"
 gson                 "gson"                 "0.1.0"
 gtable               "gtable"               "0.3.6"
@@ -2159,7 +2159,7 @@ labeling             "labeling"             "0.4.3"
 labelled             "labelled"             "2.16.0"
 lambda.r             "lambda.r"             "1.2.4"
 languageserver       "languageserver"       "0.3.16"
-later                "later"                "1.4.6"
+later                "later"                "1.4.7"
 lattice              "lattice"              "0.22-9"
 latticeExtra         "latticeExtra"         "0.6-31"
 lava                 "lava"                 "1.8.2"
@@ -2207,7 +2207,7 @@ nloptr               "nloptr"               "2.2.1"
 nnet                 "nnet"                 "7.3-20"
 numDeriv             "numDeriv"             "2016.8-1.1"
 nycflights13         "nycflights13"         "1.0.2"
-openssl              "openssl"              "2.3.4"
+openssl              "openssl"              "2.3.5"
 openxlsx             "openxlsx"             "4.2.8.1"
 org.Hs.eg.db         "org.Hs.eg.db"         "3.20.0"
 org.Mm.eg.db         "org.Mm.eg.db"         "3.20.0"
@@ -2277,7 +2277,7 @@ RcppProgress         "RcppProgress"         "0.4.2"
 RcppTOML             "RcppTOML"             "0.2.3"
 RCurl                "RCurl"                "1.98-1.17"
 Rdpack               "Rdpack"               "2.6.6"
-readr                "readr"                "2.1.6"
+readr                "readr"                "2.2.0"
 readxl               "readxl"               "1.4.5"
 recipes              "recipes"              "1.3.1"
 reformulas           "reformulas"           "0.4.4"
@@ -2335,7 +2335,7 @@ SeuratObject         "SeuratObject"         "5.3.0"
 sfd                  "sfd"                  "0.1.0"
 shadowtext           "shadowtext"           "0.1.6"
 shape                "shape"                "1.4.6.1"
-shiny                "shiny"                "1.12.1"
+shiny                "shiny"                "1.13.0"
 SingleCellExperiment "SingleCellExperiment" "1.28.1"
 sitmo                "sitmo"                "2.0.2"
 slam                 "slam"                 "0.1-55"
@@ -2391,7 +2391,7 @@ topGO                "topGO"                "2.58.0"
 trackViewer          "trackViewer"          "1.42.0"
 treeio               "treeio"               "1.30.0"
 triebeard            "triebeard"            "0.4.1"
-tseries              "tseries"              "0.10-59"
+tseries              "tseries"              "0.10-60"
 TTR                  "TTR"                  "0.24.4"
 tune                 "tune"                 "2.0.1"
 tweenr               "tweenr"               "2.0.3"
@@ -2425,8 +2425,8 @@ XML                  "XML"                  "3.99-0.22"
 xml2                 "xml2"                 "1.5.2"
 xmlparsedata         "xmlparsedata"         "1.0.5"
 xopen                "xopen"                "1.0.1"
-xtable               "xtable"               "1.8-4"
-xts                  "xts"                  "0.14.1"
+xtable               "xtable"               "1.8-8"
+xts                  "xts"                  "0.14.2"
 XVector              "XVector"              "0.46.0"
 yaml                 "yaml"                 "2.3.12"
 yardstick            "yardstick"            "1.3.2"
