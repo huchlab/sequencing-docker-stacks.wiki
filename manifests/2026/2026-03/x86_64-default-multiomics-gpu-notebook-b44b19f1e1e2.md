@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-06T08:05:03Z
+- Build timestamp: 2026-03-09T05:16:18Z
 - Docker image: `quay.io/huchlab/multiomics-gpu-notebook:b44b19f1e1e2`
 - Docker image size: 17.8GB
 - Git commit SHA: [b44b19f1e1e2b22e8717000a3ea50b0252bea4f3](https://github.com/huchlab/sequencing-docker-stacks/commit/b44b19f1e1e2b22e8717000a3ea50b0252bea4f3)
@@ -2303,9 +2303,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × AMD EPYC 9V74 80-Core Processor
+  CPU: 4 × AMD EPYC 7763 64-Core Processor
   WORD_SIZE: 64
-  LLVM: libLLVM-18.1.7 (ORCJIT, znver4)
+  LLVM: libLLVM-18.1.7 (ORCJIT, znver3)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:
