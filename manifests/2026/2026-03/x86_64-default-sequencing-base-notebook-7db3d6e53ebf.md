@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-17T13:40:54Z
+- Build timestamp: 2026-03-23T06:15:58Z
 - Docker image: `quay.io/huchlab/sequencing-base-notebook:7db3d6e53ebf`
 - Docker image size: 12.9GB
 - Git commit SHA: [7db3d6e53ebf1439a3bcfd36412d32e5496ecd1c](https://github.com/huchlab/sequencing-docker-stacks/commit/7db3d6e53ebf1439a3bcfd36412d32e5496ecd1c)
@@ -27,7 +27,7 @@ Python 3.13.12
     conda-build version : not installed
          python version : 3.13.12.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=icelake
                           __conda=26.1.1=0
                           __glibc=2.39=0
                           __linux=6.14.0=0
@@ -69,7 +69,7 @@ Python 3.13.12
        virtual packages : __unix=0=0
                           __linux=6.14.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
                           https://conda.anaconda.org/bioconda/linux-64
@@ -1848,9 +1848,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × AMD EPYC 7763 64-Core Processor
+  CPU: 4 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
   WORD_SIZE: 64
-  LLVM: libLLVM-18.1.7 (ORCJIT, znver3)
+  LLVM: libLLVM-18.1.7 (ORCJIT, icelake-server)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:

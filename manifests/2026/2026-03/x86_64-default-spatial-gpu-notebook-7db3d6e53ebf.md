@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-17T14:47:31Z
+- Build timestamp: 2026-03-23T06:27:47Z
 - Docker image: `quay.io/huchlab/spatial-gpu-notebook:7db3d6e53ebf`
 - Docker image size: 21.2GB
 - Git commit SHA: [7db3d6e53ebf1439a3bcfd36412d32e5496ecd1c](https://github.com/huchlab/sequencing-docker-stacks/commit/7db3d6e53ebf1439a3bcfd36412d32e5496ecd1c)
